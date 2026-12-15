@@ -1,0 +1,1051 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Soʻzbogʻ</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Ingliz tilini oʻzbek tilida oʻrganing: darslar, soʻz kartochkalari, talaffuz va testlar.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: emerald paper. Warm cream ground with a faint ruled grid, deep emerald brand, one terracotta accent, Bricolage Grotesque headlines, 14px rounded buttons, hairline borders. Dark mode: forest night. Motion: staged entrance, count-ups, filling bars, drifting glow, answer feedback, clock pulse. */
+:root{
+  --bg:#f4efe3;--card:#fffdf8;--fg:#15251c;--muted:#55645a;--line:#ddd5c1;--field:#b4aa90;
+  --brand:#0e6b4a;--on-brand:#ffffff;--soft:#ebe4d2;--pop:#ee7b4d;--on-pop:#2a0f05;
+  --good:#0b7a3e;--good-bg:#dcf1e1;--bad:#b3261e;--bad-bg:#fbe3df;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif;
+  --r:18px;--r-s:10px;
+  --shadow:0 1px 0 rgba(21,37,28,.05),0 12px 26px -18px rgba(21,37,28,.45);
+  --shadow-up:0 2px 0 rgba(21,37,28,.06),0 20px 34px -18px rgba(21,37,28,.5);
+  --glow1:rgba(14,107,74,.14);--glow2:rgba(238,123,77,.16);--grid:rgba(14,107,74,.07);
+  --ease:cubic-bezier(.2,.7,.2,1);color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1a14;--card:#13271e;--fg:#eaf3ec;--muted:#a7bdaf;--line:#254536;--field:#3d6650;--brand:#4fd39a;--on-brand:#04180f;--soft:#183226;--pop:#ff9b6e;--on-pop:#2a0f05;--good:#7fe3a8;--good-bg:#12402b;--bad:#ff9d94;--bad-bg:#44222a;--shadow:0 1px 2px rgba(0,0,0,.35),0 14px 30px -16px rgba(0,0,0,.7);--shadow-up:0 2px 4px rgba(0,0,0,.35),0 22px 40px -16px rgba(0,0,0,.85);--glow1:rgba(79,211,154,.16);--glow2:rgba(255,155,110,.10);--grid:rgba(79,211,154,.06);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1a14;--card:#13271e;--fg:#eaf3ec;--muted:#a7bdaf;--line:#254536;--field:#3d6650;--brand:#4fd39a;--on-brand:#04180f;--soft:#183226;--pop:#ff9b6e;--on-pop:#2a0f05;--good:#7fe3a8;--good-bg:#12402b;--bad:#ff9d94;--bad-bg:#44222a;--shadow:0 1px 2px rgba(0,0,0,.35),0 14px 30px -16px rgba(0,0,0,.7);--shadow-up:0 2px 4px rgba(0,0,0,.35),0 22px 40px -16px rgba(0,0,0,.85);--glow1:rgba(79,211,154,.16);--glow2:rgba(255,155,110,.10);--grid:rgba(79,211,154,.06);color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);background-image:radial-gradient(900px 520px at 92% -6%,var(--glow1),transparent 70%),radial-gradient(760px 520px at 8% 108%,var(--glow2),transparent 70%),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:auto,auto,34px 34px,34px 34px;background-repeat:no-repeat,no-repeat,repeat,repeat;background-attachment:fixed;color:var(--fg);font:400 17px/1.6 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-bottom:96px;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.in{max-width:1040px;margin:0 auto}
+h1,h2,h3{font-family:var(--display);line-height:1.16;margin:0;text-wrap:balance;letter-spacing:-.03em;font-weight:600}
+h1{font-size:clamp(2rem,5.8vw,3.5rem);overflow-wrap:anywhere}
+h2{font-size:clamp(1.6rem,4vw,2.25rem)}
+h3{font-size:1.15rem}
+p{margin:0}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--pop);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:color-mix(in srgb,var(--bg) 74%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);z-index:20;border-bottom:1px solid var(--line);margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top{display:flex;align-items:center;gap:10px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;min-height:44px;min-width:44px;margin-right:auto;text-decoration:none;color:inherit;font:700 1.15rem var(--display);white-space:nowrap}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:12px;background:var(--brand);color:var(--on-brand);box-shadow:3px 3px 0 var(--pop);font-size:1.05rem;transition:transform .4s var(--ease)}
+.logo:hover b{transform:rotate(-8deg) scale(1.06)}
+.stat{display:flex;gap:5px;align-items:baseline;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 10px;font-size:14px;white-space:nowrap;color:var(--muted)}
+.stat strong{font:700 1rem var(--display);font-variant-numeric:tabular-nums;color:var(--fg);min-width:1ch;text-align:right}
+.dnav{display:none}
+.mnav{position:fixed;left:0;right:0;bottom:0;z-index:25;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:var(--card);border-top:1px solid var(--line);padding:8px max(16px,env(safe-area-inset-right,0px)) calc(8px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+nav a{display:grid;place-items:center;text-align:center;line-height:1.2;min-height:48px;border-radius:12px;text-decoration:none;color:var(--muted);font-weight:600;font-size:14px;transition:background .25s,color .25s}
+nav a:hover{color:var(--fg)}
+nav a[aria-current="page"]{background:var(--soft);color:var(--fg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:8px 24px;border:1.5px solid var(--field);border-radius:14px;background:var(--card);box-shadow:0 2px 0 var(--line);font-weight:600;cursor:pointer;text-decoration:none;color:var(--fg);transition:transform .2s var(--ease),box-shadow .2s,filter .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 4px 0 var(--line);border-color:var(--brand)}
+.btn:active{transform:translateY(0) scale(.98);box-shadow:none}
+.btn.main{background:var(--brand);border-color:var(--brand);color:var(--on-brand);box-shadow:0 3px 0 color-mix(in srgb,var(--brand) 55%,#000)}
+.btn.main:hover{filter:brightness(1.1);border-color:var(--brand)}
+.btn.pop{background:var(--pop);border-color:var(--pop);color:var(--on-pop)}
+.btn.pop:hover{filter:brightness(1.06);border-color:var(--pop)}
+.btn[disabled]{opacity:.5;cursor:default;transform:none;box-shadow:none}
+.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.view{padding-block:32px 24px}
+.hero{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr);gap:36px;align-items:center;padding-block:8px 48px}
+.hero p{color:var(--muted);font-size:1.12rem;max-width:32em;margin:16px 0 26px}
+.aura{position:absolute;inset:-12px -8px 20px;z-index:-1;overflow:hidden;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 62% 70% at 40% 42%,#000 15%,transparent 100%);mask-image:radial-gradient(ellipse 62% 70% at 40% 42%,#000 15%,transparent 100%)}
+.aura::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--field) 1.4px,transparent 1.6px);background-size:30px 30px;opacity:.55;animation:grid 30s linear infinite}
+.aura i{position:absolute;border-radius:50%;filter:blur(80px);opacity:.3}
+.aura i:nth-child(1){width:300px;height:300px;background:var(--brand);left:8%;top:4%;animation:drift 17s ease-in-out infinite alternate}
+.aura i:nth-child(2){width:240px;height:240px;background:var(--pop);right:12%;bottom:6%;animation:drift 21s ease-in-out infinite alternate-reverse}
+mark{background:linear-gradient(var(--pop),var(--pop)) no-repeat 0 92%/0 .12em;color:inherit;padding:0 .04em;-webkit-box-decoration-break:clone;box-decoration-break:clone;overflow-wrap:anywhere;animation:ul 1.1s .55s var(--ease) forwards}
+.figures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid var(--line);margin-top:30px;padding-top:18px;max-width:520px}
+.figures div{display:grid;gap:2px;align-content:start;min-width:0}
+.figures strong{font:700 clamp(1.8rem,5vw,2.5rem)/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.figures strong small{font:500 .5em var(--body);color:var(--muted);letter-spacing:0}
+.figures span{font-size:14px;color:var(--muted);line-height:1.35}
+.deck{position:relative;max-width:420px;width:100%;justify-self:center;padding:0 12px 12px 0;perspective:900px}
+.deck::before,.deck::after{content:"";position:absolute;border:1px solid var(--line);border-radius:var(--r);background:var(--soft)}
+.deck::before{inset:20px 0 0 20px;transform:rotate(3deg)}
+.deck::after{inset:12px 6px 6px 8px;transform:rotate(-2deg);background:color-mix(in srgb,var(--brand) 26%,var(--card))}
+.flip{position:relative;z-index:1;width:100%;min-height:250px;border:1px solid var(--field);border-radius:var(--r);background:var(--card);box-shadow:var(--shadow);display:grid;place-content:center;gap:8px;padding:24px;cursor:pointer;text-align:center;transition:box-shadow .3s}
+.flip:hover{box-shadow:var(--shadow-up)}
+.flip .w{font:700 clamp(2rem,7.5vw,2.9rem)/1.1 var(--display);overflow-wrap:anywhere}
+.flip small{font-size:15px;color:var(--muted)}
+.flip.turn{animation:turn .5s var(--ease)}
+.deckbar{position:relative;z-index:1;display:flex;gap:12px;justify-content:center;margin-top:22px;flex-wrap:wrap}
+.bar{height:12px;border:1px solid var(--line);border-radius:99px;background:var(--soft);overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--pop));width:0;border-radius:99px;transition:width 1s var(--ease)}
+.sec{display:grid;gap:8px;margin-bottom:22px}
+.sec p{color:var(--muted)}
+.path{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.path a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;min-height:100%;padding:18px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);box-shadow:var(--shadow);text-decoration:none;color:inherit;transition:transform .25s var(--ease),box-shadow .25s,border-color .25s}
+.path a:hover{transform:translateY(-3px);box-shadow:var(--shadow-up);border-color:var(--brand)}
+.path a::after{content:"";width:9px;height:9px;border-top:2px solid var(--muted);border-right:2px solid var(--muted);transform:rotate(45deg);margin-right:4px;transition:transform .25s var(--ease),border-color .25s}
+.path a:hover::after{transform:translateX(5px) rotate(45deg);border-color:var(--brand)}
+.num{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;border:1px solid var(--field);font:700 1.2rem var(--display);background:var(--soft)}
+.done .num{background:var(--brand);border-color:var(--brand);color:var(--on-brand);animation:pop .6s .3s var(--ease) both}
+.path span span{display:block}
+.path .meta{font-size:14px;color:var(--muted)}
+.lv{font-size:14px;font-weight:600;color:var(--brand);letter-spacing:.04em}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--brand);font-weight:600;text-decoration:none;margin-bottom:8px}
+.back:hover{text-decoration:underline}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--soft);padding:4px;border-radius:14px;margin:22px 0;max-width:520px}
+.tabs.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tabs.four button{padding:0 2px;font-size:14px}
+.tabs.two{grid-template-columns:repeat(2,1fr);margin:0;max-width:none}
+.authf{display:grid;gap:16px}
+.authf h2{font-size:1.6rem}
+.tabs button{min-height:46px;border:0;border-radius:10px;background:transparent;font-weight:600;cursor:pointer;font-size:16px;color:var(--muted);transition:background .25s,color .25s,box-shadow .25s}
+.tabs button[aria-selected="true"]{background:var(--brand);color:var(--on-brand);box-shadow:var(--shadow)}
+.words{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-bottom:24px}
+.word{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-content:start;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;transition:border-color .25s,transform .25s var(--ease),box-shadow .25s}
+.word:hover{border-color:var(--brand);transform:translateY(-2px);box-shadow:var(--shadow)}
+.word .en{font:700 1.3rem var(--display)}
+.word .uz{font-weight:600;color:var(--brand)}
+.word .ex{grid-column:1/-1;font-size:15px;color:var(--muted)}
+.word .ex b{color:var(--fg);font-weight:600;display:block}
+.hide .uz,.hide .ex span{filter:blur(6px);user-select:none}
+.say{grid-row:span 2;width:48px;height:48px;border-radius:50%;border:1px solid var(--field);background:var(--soft);display:grid;place-items:center;cursor:pointer;padding:0;transition:background .2s,transform .2s var(--ease)}
+.say:hover{background:var(--pop);color:var(--on-pop);transform:scale(1.08)}
+.say svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(18px,4vw,32px);max-width:720px;display:grid;gap:18px;box-shadow:var(--shadow);min-width:0}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600}
+.tip{background:var(--soft);border-radius:var(--r-s);padding:14px 16px}
+.q{font:600 1.4rem/1.35 var(--display);overflow-wrap:anywhere}
+.opts{display:grid;gap:12px}
+.opt{min-height:54px;text-align:left;padding:10px 16px;border:1.5px solid var(--line);border-radius:var(--r-s);background:var(--card);cursor:pointer;font-weight:600;overflow-wrap:anywhere;transition:border-color .2s,transform .2s var(--ease),background .2s}
+.opt:not([disabled]):hover{border-color:var(--brand);transform:translateX(4px)}
+.opt.ok{background:var(--good-bg);border-color:var(--good);animation:pop .45s var(--ease)}
+.opt.no{background:var(--bad-bg);border-color:var(--bad);animation:shake .45s}
+.opt[disabled]{cursor:default}
+.fb{border-radius:var(--r-s);padding:14px 16px;font-weight:600;animation:rise .4s var(--ease) both}
+.fb.ok{background:var(--good-bg);color:var(--good)}
+.fb.no{background:var(--bad-bg);color:var(--bad)}
+.slot{min-height:64px;border-bottom:2px dashed var(--field);display:flex;flex-wrap:wrap;gap:8px;padding-bottom:10px;align-content:flex-start}
+.chips{display:flex;flex-wrap:wrap;gap:8px;min-height:48px}
+.chip{min-height:46px;min-width:46px;padding:0 16px;border:1px solid var(--field);border-radius:12px;background:var(--card);font-weight:600;cursor:pointer;transition:transform .15s var(--ease),border-color .2s}
+.chip:hover{border-color:var(--brand);transform:translateY(-2px)}
+.chip.used{visibility:hidden}
+.score{font:700 clamp(3.2rem,13vw,5rem)/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.search{width:100%;max-width:520px;min-height:52px;padding:0 16px;border:1.5px solid var(--field);border-radius:var(--r-s);background:var(--card);margin-bottom:18px}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+.link{background:none;border:0;min-height:44px;padding:0;color:var(--brand);font-weight:600;text-decoration:underline;cursor:pointer;justify-self:start;text-align:left}
+.avatar{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:var(--pop);color:var(--on-pop);font:700 1.1rem var(--display);text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s}
+.avatar:hover{transform:scale(1.08)}
+.avatar[aria-current="page"]{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--pop)}
+.onboard .stat,.onboard .avatar{display:none}
+body.onboard nav{display:none!important}
+.onboard .logo span{display:inline}
+.field{display:grid;gap:8px;font-weight:600}
+.field input{width:100%;min-height:52px;padding:0 14px;border:1.5px solid var(--field);border-radius:var(--r-s);background:var(--bg);font-weight:400;transition:border-color .2s,box-shadow .2s}
+.field input:focus,textarea:focus,.search:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px color-mix(in srgb,var(--brand) 22%,transparent)}
+.err{color:var(--bad);font-weight:600;font-size:15px}
+.err:empty{display:none}
+.levels{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.level{display:flex;flex-direction:column;gap:16px;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);min-width:0;transition:transform .3s var(--ease),box-shadow .3s,border-color .3s}
+.level:hover{transform:translateY(-4px);box-shadow:var(--shadow-up);border-color:var(--brand)}
+.level.cur{border:2px solid var(--brand);background:color-mix(in srgb,var(--brand) 10%,var(--card))}
+.lhead{display:flex;gap:14px;align-items:center}
+.code{display:grid;place-items:center;flex:none;width:58px;height:58px;border-radius:18px;background:var(--brand);color:var(--on-brand);box-shadow:3px 3px 0 var(--pop);font:700 1.35rem var(--display)}
+.level ol{margin:0;padding-left:22px;display:grid;gap:8px}
+.level li span{display:block;font-size:14px;color:var(--muted)}
+.level .btn{margin-top:auto}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.filters .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.clock{position:sticky;top:calc(69px + env(safe-area-inset-top,0px));z-index:15;display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--soft);border:1px solid var(--field);border-radius:var(--r-s);padding:10px 14px;margin-bottom:18px;max-width:720px;font-weight:600}
+.clock strong{font:700 1.4rem var(--display);font-variant-numeric:tabular-nums}
+.clock .btn{min-height:44px;margin-left:auto;padding:4px 12px;font-size:15px}
+.clock.low{border-color:var(--bad);animation:beat 1s ease-in-out infinite}
+.clock.low strong{color:var(--bad)}
+.gapb{margin-bottom:18px}
+.passage p{max-width:65ch}
+form#test{display:grid;gap:14px;max-width:720px;margin-bottom:22px}
+form#test>.btn{justify-self:start}
+.item{margin:0;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);display:grid;gap:8px;min-width:0;transition:border-color .3s,background .3s}
+.item legend{float:left;width:100%;font-weight:600;padding:0;margin-bottom:8px}
+.item legend+*{clear:both}
+.item.ok{border-color:var(--good);background:var(--good-bg)}
+.item.no{border-color:var(--bad);background:var(--bad-bg)}
+.choice{display:flex;gap:12px;align-items:center;min-height:46px;cursor:pointer}
+.choice input{width:20px;height:20px;flex:none;accent-color:var(--brand)}
+.key{font-weight:600;font-size:15px}.key:empty{display:none}
+textarea{width:100%;min-height:200px;padding:14px;border:1.5px solid var(--field);border-radius:var(--r-s);background:var(--bg);color:var(--fg);font:400 17px/1.6 var(--body);resize:vertical}
+summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600;color:var(--brand)}
+caption{text-align:left;font-weight:600;padding-bottom:6px}
+th{text-align:left;padding:8px 12px 8px 0;border-bottom:2px solid var(--field)}
+.qlist{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.qlist li{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.qlist .say{flex:none}
+/* entrance: hidden only while motion is allowed and the element is still below the fold */
+.anim .rv:not(.shown){opacity:0;transform:translateY(22px)}
+.rv.shown{animation:rise .65s var(--ease) both;animation-delay:calc(var(--i,0)*70ms)}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(.9)}60%{transform:scale(1.04)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+@keyframes turn{0%{transform:rotateY(-85deg);opacity:.4}100%{transform:none;opacity:1}}
+@keyframes ul{to{background-size:100% .12em}}
+@keyframes grid{to{background-position:30px 30px}}
+@keyframes drift{to{transform:translate(70px,40px) scale(1.18)}}
+@keyframes beat{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--bad) 22%,transparent)}}
+@media (min-width:900px){
+  body{padding-bottom:32px}
+  .mnav{display:none}
+  .dnav{display:flex;gap:4px}
+  nav a{padding:0 14px;min-height:44px;font-size:15px;white-space:nowrap}
+}
+@media (max-width:480px){body:not(.onboard) .logo span{display:none}}
+@media (min-width:760px){
+  .levels{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);padding-block:32px 72px}
+  .path,.words{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:420px){.stat{padding:4px 8px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  mark{background-size:100% .12em}
+  .rv{opacity:1!important;transform:none!important}
+}
+
+.school{display:grid;gap:clamp(28px,5vw,48px);margin-top:clamp(36px,6vw,64px)}
+.courses,.steps{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;list-style:none;margin:0;padding:0}
+.course,.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:grid;gap:10px;align-content:start;box-shadow:var(--shadow);min-width:0}
+.course h3,.step h3{margin:0;font-family:var(--display);font-size:1.15rem}
+.course p,.step p{margin:0;color:var(--muted);line-height:1.6}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips b{font-family:var(--display);font-size:.9rem;padding:6px 12px;border-radius:999px;background:var(--soft);border:1px solid var(--line)}
+.step .n{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--brand);color:var(--on-brand);font-family:var(--display);font-weight:700}
+.cta-band{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,5vw,40px);display:grid;gap:16px;box-shadow:var(--shadow)}
+.cta-band h2{margin:0;font-family:var(--display)}
+.cta-band p{margin:0;color:var(--muted);max-width:60ch}
+@media (min-width:700px){.courses,.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* shop skins */
+:root[data-skin="sea"]{--bg:#eaf0fa;--card:#fbfdff;--soft:#dfe8f7;--line:#cdd9ee;--field:#a3b4d2;--brand:#1f56b8;--glow1:rgba(31,86,184,.14);--grid:rgba(31,86,184,.07);}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"])[data-skin="sea"]{--bg:#0a1428;--card:#11213f;--soft:#172b50;--line:#253f6b;--field:#3b5a90;--brand:#6aa8ff;--on-brand:#04132b;--glow1:rgba(106,168,255,.16);--grid:rgba(106,168,255,.06);}}
+:root[data-theme="dark"][data-skin="sea"]{--bg:#0a1428;--card:#11213f;--soft:#172b50;--line:#253f6b;--field:#3b5a90;--brand:#6aa8ff;--on-brand:#04132b;--glow1:rgba(106,168,255,.16);--grid:rgba(106,168,255,.06);}
+:root[data-skin="rose"]{--bg:#f8ecee;--card:#fffafa;--soft:#f2dde1;--line:#e6cdd2;--field:#c5a1aa;--brand:#b3203f;--glow1:rgba(179,32,63,.14);--grid:rgba(179,32,63,.07);}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"])[data-skin="rose"]{--bg:#1d0b12;--card:#2b121b;--soft:#381a25;--line:#5a2a3a;--field:#84445a;--brand:#ff7d96;--on-brand:#2e0610;--glow1:rgba(255,125,150,.16);--grid:rgba(255,125,150,.06);}}
+:root[data-theme="dark"][data-skin="rose"]{--bg:#1d0b12;--card:#2b121b;--soft:#381a25;--line:#5a2a3a;--field:#84445a;--brand:#ff7d96;--on-brand:#2e0610;--glow1:rgba(255,125,150,.16);--grid:rgba(255,125,150,.06);}
+:root[data-skin="violet"]{--bg:#efeaf8;--card:#fcfbff;--soft:#e4dcf3;--line:#d5c9ea;--field:#b1a1d2;--brand:#6b3fc4;--glow1:rgba(107,63,196,.14);--grid:rgba(107,63,196,.07);}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"])[data-skin="violet"]{--bg:#140d26;--card:#1e1438;--soft:#291c4d;--line:#44307a;--field:#6a53a8;--brand:#b79bff;--on-brand:#190a3a;--glow1:rgba(183,155,255,.16);--grid:rgba(183,155,255,.06);}}
+:root[data-theme="dark"][data-skin="violet"]{--bg:#140d26;--card:#1e1438;--soft:#291c4d;--line:#44307a;--field:#6a53a8;--brand:#b79bff;--on-brand:#190a3a;--glow1:rgba(183,155,255,.16);--grid:rgba(183,155,255,.06);}
+:root[data-skin="sun"]{--bg:#f6efdc;--card:#fffcf2;--soft:#eee2bd;--line:#e0d3a8;--field:#bfae7a;--brand:#9a5b00;--glow1:rgba(154,91,0,.14);--grid:rgba(154,91,0,.07);}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"])[data-skin="sun"]{--bg:#1a1406;--card:#261d0a;--soft:#33270f;--line:#54411a;--field:#7d6228;--brand:#f2b53a;--on-brand:#1d1300;--glow1:rgba(242,181,58,.16);--grid:rgba(242,181,58,.06);}}
+:root[data-theme="dark"][data-skin="sun"]{--bg:#1a1406;--card:#261d0a;--soft:#33270f;--line:#54411a;--field:#7d6228;--brand:#f2b53a;--on-brand:#1d1300;--glow1:rgba(242,181,58,.16);--grid:rgba(242,181,58,.06);}
+#me[data-av="sky"]{background:#5aa9ff;color:#06182f}
+#me[data-av="lilac"]{background:#b79bff;color:#1a0b3d}
+#me[data-av="mint"]{background:#55d6a0;color:#04180f}
+a.stat{text-decoration:none;min-height:44px;align-items:center;transition:border-color .2s,transform .2s var(--ease)}
+a.stat:hover{border-color:var(--brand);transform:translateY(-1px)}
+.balance .score small{font:600 1.1rem var(--body);color:var(--muted);letter-spacing:0}
+.shopmsg{min-height:1.6em;margin:14px 0;font-weight:600;color:var(--brand)}
+.shopmsg:focus{outline:none}
+.goods{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-bottom:30px}
+.gcard{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;align-items:center;padding:18px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);min-width:0}
+.gcard.on{border:2px solid var(--brand)}
+.gcard .btn{grid-column:1/-1}
+.gcard h3{margin-bottom:2px}
+.sw{width:48px;height:48px;border-radius:14px;border:2px solid var(--card);box-shadow:0 0 0 1px var(--field)}
+@media (min-width:760px){.goods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.simple{border-left:4px solid var(--brand)}
+.simple .lead{font-size:1.08rem;line-height:1.7}
+.exs{display:grid;gap:10px}
+.exrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 14px;background:var(--soft);border-radius:var(--r-s)}
+.exrow b{display:block}
+.exrow .uz{display:block;color:var(--muted);font-size:.95rem}
+.mist{display:grid;gap:8px;padding:14px 16px;border:1px dashed var(--field);border-radius:var(--r-s)}
+.mist p{margin:0}
+.mist .bad{color:var(--bad);background:var(--bad-bg);padding:8px 12px;border-radius:8px}
+.mist .good{color:var(--good);background:var(--good-bg);padding:8px 12px;border-radius:8px}
+.vlist{display:grid;gap:12px}
+.vlink{display:grid;gap:4px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-s);text-decoration:none;color:var(--fg);box-shadow:var(--shadow);min-height:44px;transition:transform .15s var(--ease),border-color .2s}
+.vlink:hover{transform:translateY(-2px);border-color:var(--brand)}
+.vlink .vt{font-weight:700;color:var(--brand)}
+.vlink .vt::after{content:" ↗";font-weight:400}
+.panel h3+.vlist,.panel .vlist+h3{margin-top:6px}
+.hsearch{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+.hsearch .search{flex:1 1 240px;margin:0;max-width:none}
+.rh{margin:24px 0 12px}
+.rsec{margin-bottom:22px}
+.rlist{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.rcard{display:grid;gap:4px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-s);text-decoration:none;color:var(--fg);box-shadow:var(--shadow);min-height:44px;min-width:0;transition:transform .15s var(--ease),border-color .2s}
+.rcard:hover{transform:translateY(-2px);border-color:var(--brand)}
+.rcard h3{margin:0}
+.dnav .isearch{min-width:44px;display:grid;place-items:center;padding:0}
+@media (min-width:760px){.rlist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+<header><div class="in top">
+  <a class="logo" href="#darslar" aria-label="Soʻzbogʻ bosh sahifa"><b>S</b><span>Soʻzbogʻ</span></a>
+  <div class="stat" title="Ketma-ket kunlar"><strong id="streak">0</strong> kun</div>
+  <a class="stat" href="#dokon" title="Doʻkon: ballaringizni sarflang"><strong id="xp">0</strong> ball</a>
+  <nav class="dnav" aria-label="Boʻlimlar"><a href="#darslar" data-nav="darslar">Darslar</a><a href="#takrorlash" data-nav="takrorlash">Takrorlash</a><a href="#lugat" data-nav="lugat">Lugʻat</a><a href="#mock" data-nav="mock">Mock IELTS</a><a href="#video" data-nav="video">Videolar</a><a href="#qidiruv" data-nav="qidiruv" class="isearch" aria-label="Qidiruv"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a></nav>
+  <a class="avatar" id="me" href="#profil" data-nav="profil" aria-label="Profil">?</a>
+</div></header>
+<main class="in view" id="view" tabindex="-1"></main>
+<nav class="mnav" aria-label="Boʻlimlar"><a href="#darslar" data-nav="darslar">Darslar</a><a href="#takrorlash" data-nav="takrorlash">Takrorlash</a><a href="#lugat" data-nav="lugat">Lugʻat</a><a href="#mock" data-nav="mock">Mock IELTS</a></nav>
+
+<script>
+const L = [
+{t:"Salomlashish",e:"Greetings",lv:"A1",
+w:[["hello","salom","Hello, my name is Ali.","Salom, mening ismim Ali."],["goodbye","xayr","Goodbye, see you tomorrow.","Xayr, ertagacha."],["please","iltimos","Sit down, please.","Iltimos, oʻtiring."],["thank you","rahmat","Thank you for your help.","Yordamingiz uchun rahmat."],["sorry","kechirasiz","Sorry, I am late.","Kechirasiz, kechikdim."],["name","ism","What is your name?","Ismingiz nima?"],["friend","doʻst","She is my friend.","U mening doʻstim."],["morning","ertalab, tong","Good morning, teacher!","Xayrli tong, ustoz!"]],
+g:{h:"To be: am, is, are",p:"Ingliz tilida «men talabaman» kabi gaplarda albatta am, is yoki are ishlatiladi.",r:[["I am","I am a student. — Men talabaman."],["He / She / It is","She is a doctor. — U shifokor."],["We / You / They are","They are friends. — Ular doʻst."]],tip:"Savol berish uchun am/is/are oldinga chiqadi: Are you ready? — Tayyormisiz?"},
+q:[["I ___ a student.",["am","is","are"],0,"I bilan faqat am ishlatiladi."],["She ___ my friend.",["am","is","are"],1,"He, she, it bilan is ishlatiladi."],["___ you ready?",["Is","Am","Are"],2,"You bilan are ishlatiladi."]],
+s:[["Mening ismim Ali.","My name is Ali"],["Siz mening doʻstimsiz.","You are my friend"]]},
+{t:"Oila",e:"Family",lv:"A1",
+w:[["mother","ona","My mother is a teacher.","Onam oʻqituvchi."],["father","ota","My father works in a bank.","Otam bankda ishlaydi."],["brother","aka, uka","I have one brother.","Mening bitta akam bor."],["sister","opa, singil","His sister is ten.","Uning singlisi oʻn yoshda."],["son","oʻgʻil","Their son is a baby.","Ularning oʻgʻli chaqaloq."],["daughter","qiz farzand","Our daughter likes books.","Qizimiz kitoblarni yaxshi koʻradi."],["grandmother","buvi","My grandmother cooks well.","Buvim mazali ovqat pishiradi."],["house","uy","This is our house.","Bu bizning uyimiz."]],
+g:{h:"Egalik olmoshlari",p:"«Mening, sening, uning» soʻzlari otdan oldin keladi.",r:[["my / your","my book, your bag — mening kitobim, sizning sumkangiz"],["his / her","his car, her phone — uning (erkak / ayol)"],["our / their","our home, their son — bizning, ularning"]],tip:"Have va has: I have a sister. He has a sister."},
+q:[["Ali has a dog. ___ dog is small.",["His","Her","Their"],0,"Ali erkak, shuning uchun his."],["She ___ two brothers.",["have","has","is"],1,"He, she, it bilan has."],["We love ___ mother.",["we","us","our"],2,"Egalik uchun our."]],
+s:[["Mening bitta opam bor.","I have one sister"],["Bu bizning uyimiz.","This is our house"]]},
+{t:"Raqamlar va vaqt",e:"Numbers and time",lv:"A1",
+w:[["seven","yetti","There are seven days in a week.","Haftada yetti kun bor."],["twelve","oʻn ikki","A year has twelve months.","Bir yilda oʻn ikki oy bor."],["twenty","yigirma","I am twenty years old.","Men yigirma yoshdaman."],["hour","soat (60 daqiqa)","Wait one hour.","Bir soat kuting."],["minute","daqiqa","I need five minutes.","Menga besh daqiqa kerak."],["today","bugun","Today is Monday.","Bugun dushanba."],["tomorrow","ertaga","See you tomorrow.","Ertaga koʻrishamiz."],["week","hafta","I study every week.","Men har hafta oʻqiyman."]],
+g:{h:"There is, there are",p:"Biror narsa borligini aytish uchun ishlatiladi.",r:[["There is","There is a clock. — Soat bor."],["There are","There are two clocks. — Ikkita soat bor."],["What time is it?","It is seven o’clock. — Soat yetti."]],tip:"Birlikda there is, koʻplikda there are."},
+q:[["There ___ five books.",["is","are","am"],1,"Beshta kitob koʻplik, shuning uchun are."],["There ___ a table.",["is","are","be"],0,"Bitta stol: is."],["What ___ is it?",["hour","clock","time"],2,"Soat soʻrash: What time is it?"]],
+s:[["Soat necha boʻldi?","What time is it"],["Bugun dushanba.","Today is Monday"]]},
+{t:"Ovqat",e:"Food",lv:"A1",
+w:[["bread","non","I buy bread every day.","Men har kuni non sotib olaman."],["water","suv","Can I have some water?","Suv bersangiz boʻladimi?"],["meat","goʻsht","He does not eat meat.","U goʻsht yemaydi."],["apple","olma","This apple is sweet.","Bu olma shirin."],["tea","choy","We drink green tea.","Biz koʻk choy ichamiz."],["breakfast","nonushta","Breakfast is ready.","Nonushta tayyor."],["delicious","mazali","The soup is delicious.","Shoʻrva mazali."],["hungry","och (qorni)","I am very hungry.","Qornim juda och."]],
+g:{h:"A, an, some",p:"Sanaladigan va sanalmaydigan narsalar har xil ishlatiladi.",r:[["a","a banana — undosh tovush oldidan"],["an","an apple — unli tovush oldidan"],["some","some water, some bread — sanalmaydigan narsalar"]],tip:"Water, bread, meat sanalmaydi: “a water” demaymiz."},
+q:[["I eat ___ apple.",["a","an","some"],1,"Apple unli tovush bilan boshlanadi."],["Please give me ___ water.",["an","a","some"],2,"Water sanalmaydi."],["She has ___ banana.",["a","an","any"],0,"Banana undosh bilan boshlanadi."]],
+s:[["Men juda ochman.","I am very hungry"],["Biz koʻk choy ichamiz.","We drink green tea"]]},
+{t:"Kundalik ishlar",e:"Daily routine",lv:"A1",
+w:[["wake up","uygʻonmoq","I wake up at six.","Men oltida uygʻonaman."],["work","ishlamoq","They work in an office.","Ular ofisda ishlashadi."],["study","oʻqimoq, oʻrganmoq","We study English.","Biz ingliz tilini oʻrganamiz."],["read","oʻqimoq (matn)","She reads before bed.","U uxlashdan oldin kitob oʻqiydi."],["write","yozmoq","Write your name here.","Ismingizni shu yerga yozing."],["sleep","uxlamoq","I sleep eight hours.","Men sakkiz soat uxlayman."],["always","doim","He always walks to school.","U maktabga doim piyoda boradi."],["never","hech qachon","I never smoke.","Men hech qachon chekmayman."]],
+g:{h:"Present Simple",p:"Odatiy, takrorlanadigan ish-harakatlar uchun.",r:[["I / You / We / They","I work. — Men ishlayman."],["He / She / It","He works. — fe’lga -s qoʻshiladi"],["Inkor","I do not work. She does not work."],["Savol","Do you work? Does he work?"]],tip:"Does ishlatilsa, fe’ldagi -s yoʻqoladi: Does she read?"},
+q:[["He ___ English every day.",["study","studies","studying"],1,"He bilan: study → studies."],["___ you like tea?",["Does","Are","Do"],2,"You bilan savol: Do."],["She does not ___ here.",["work","works","working"],0,"Does not dan keyin fe’l oʻzgarmaydi."]],
+s:[["Men oltida uygʻonaman.","I wake up at six"],["Siz ingliz tilini oʻrganasizmi?","Do you study English"]]},
+{t:"Hozir nima qilyapsiz?",e:"Right now",lv:"A2",
+w:[["now","hozir","I am busy now.","Hozir bandman."],["cook","ovqat pishirmoq","Dad is cooking.","Dadam ovqat pishiryapti."],["play","oʻynamoq","The children are playing.","Bolalar oʻynashyapti."],["watch","tomosha qilmoq","We are watching a film.","Biz film koʻryapmiz."],["listen","tinglamoq","Listen to this song.","Bu qoʻshiqni tinglang."],["run","yugurmoq","He is running in the park.","U bogʻda yuguryapti."],["wait","kutmoq","I am waiting for you.","Sizni kutyapman."],["rain","yomgʻir yogʻmoq","It is raining.","Yomgʻir yogʻyapti."]],
+g:{h:"Present Continuous",p:"Ayni hozir boʻlayotgan ish: am/is/are + fe’l-ing.",r:[["I am reading","Men oʻqiyapman."],["She is cooking","U ovqat pishiryapti."],["They are playing","Ular oʻynashyapti."],["Savol","What are you doing? — Nima qilyapsiz?"]],tip:"run → running, write → writing."},
+q:[["Look! It ___.",["rains","is raining","rain"],1,"Look! — ayni hozir boʻlyapti."],["They are ___ football.",["play","plays","playing"],2,"are + fe’l-ing."],["What ___ you doing?",["are","do","is"],0,"You bilan are."]],
+s:[["Men sizni kutyapman.","I am waiting for you"],["Nima qilyapsiz?","What are you doing"]]},
+{t:"Sayohat va yoʻl soʻrash",e:"Travel",lv:"A2",
+w:[["airport","aeroport","The airport is far.","Aeroport uzoqda."],["ticket","chipta","I need one ticket.","Menga bitta chipta kerak."],["street","koʻcha","This street is long.","Bu koʻcha uzun."],["left","chap","Turn left here.","Shu yerdan chapga buriling."],["right","oʻng","The bank is on the right.","Bank oʻng tomonda."],["near","yaqin","Is the hotel near?","Mehmonxona yaqinmi?"],["far","uzoq","It is not far.","U uzoq emas."],["help","yordam bermoq","Can you help me?","Menga yordam bera olasizmi?"]],
+g:{h:"Can va yoʻl koʻrsatish",p:"Can qobiliyat va iltimos uchun. Undan keyin fe’l oʻzgarmaydi.",r:[["I can swim.","Men suza olaman."],["Can you help me?","Menga yordam bera olasizmi?"],["Where is the station?","Bekat qayerda?"],["Go straight, turn left.","Toʻgʻri yuring, chapga buriling."]],tip:"Inkor shakli: cannot yoki can’t."},
+q:[["Can you ___ me?",["helps","help","helping"],1,"Can dan keyin fe’l oʻzgarmaydi."],["___ is the airport?",["Where","What","Who"],0,"Joy soʻrash: Where."],["She can ___ English.",["speaks","to speak","speak"],2,"can + speak."]],
+s:[["Menga yordam bera olasizmi?","Can you help me"],["Bekat qayerda?","Where is the station"]]},
+{t:"Oʻtgan zamon",e:"The past",lv:"A2",
+w:[["yesterday","kecha","I was at home yesterday.","Kecha uyda edim."],["went","bordi","We went to Samarkand.","Biz Samarqandga bordik."],["saw","koʻrdi","I saw a good film.","Men yaxshi film koʻrdim."],["bought","sotib oldi","She bought a dress.","U koʻylak sotib oldi."],["visited","ziyorat qildi, borib koʻrdi","They visited Bukhara.","Ular Buxoroga borishdi."],["last year","oʻtgan yili","I started last year.","Men oʻtgan yili boshladim."],["ago","oldin","He left two days ago.","U ikki kun oldin ketdi."],["finished","tugatdi","I finished my homework.","Uy vazifamni tugatdim."]],
+g:{h:"Past Simple",p:"Oʻtmishda tugagan ish-harakatlar uchun.",r:[["Toʻgʻri fe’llar","visit → visited, finish → finished"],["Notoʻgʻri fe’llar","go → went, see → saw, buy → bought"],["Was / were","I was, they were — edim, edilar"],["Inkor va savol","I did not go. Did you go?"]],tip:"Did ishlatilsa, fe’l asosiy shaklda qoladi: Did you see?"},
+q:[["We ___ to Samarkand last year.",["go","went","gone"],1,"go fe’lining oʻtgan zamoni: went."],["Did you ___ the film?",["saw","seeing","see"],2,"Did dan keyin asosiy shakl."],["They ___ at home yesterday.",["were","was","are"],0,"They bilan oʻtgan zamonda were."]],
+s:[["Men yaxshi film koʻrdim.","I saw a good film"],["Siz kecha bordingizmi?","Did you go yesterday"]]},
+{"t": "Xarid qilish", "e": "Shopping", "lv": "A2", "w": [["price", "narx", "What is the price?", "Narxi qancha?"], ["cheap", "arzon", "This shop is cheap.", "Bu doʻkon arzon."], ["expensive", "qimmat", "The phone is expensive.", "Telefon qimmat."], ["size", "oʻlcham", "What size do you wear?", "Qaysi oʻlchamni kiyasiz?"], ["pay", "toʻlamoq", "I will pay by card.", "Karta bilan toʻlayman."], ["cash", "naqd pul", "Do you have cash?", "Naqd pulingiz bormi?"], ["discount", "chegirma", "There is a discount today.", "Bugun chegirma bor."], ["try on", "kiyib koʻrmoq", "Can I try on this shirt?", "Bu koʻylakni kiyib koʻrsam boʻladimi?"]], "g": {"h": "Qiyosiy va orttirma daraja", "p": "Narsalarni solishtirish uchun ishlatiladi.", "r": [["cheap → cheaper", "This bag is cheaper than that one. — Bu sumka unisidan arzonroq."], ["the cheapest", "It is the cheapest bag. — Bu eng arzon sumka."], ["more / the most", "more expensive, the most expensive — uzun sifatlar"], ["good → better → best", "Notoʻgʻri shakl"]], "tip": "Solishtirishda than ishlatiladi: bigger than."}, "q": [["This bag is ___ than that one.", ["cheap", "cheaper", "cheapest"], 1, "Than bilan qiyosiy daraja ishlatiladi."], ["It is the ___ expensive shop in town.", ["more", "most", "much"], 1, "Eng: the most."], ["My house is bigger ___ yours.", ["than", "then", "that"], 0, "Solishtirishda than."]], "s": [["Bu koʻylak juda qimmat.", "This dress is very expensive"], ["Karta bilan toʻlasam boʻladimi?", "Can I pay by card"]]},
+{"t": "Sogʻliq", "e": "Health", "lv": "A2", "w": [["headache", "bosh ogʻrigʻi", "I have a headache.", "Boshim ogʻriyapti."], ["fever", "isitma", "The child has a fever.", "Bolaning isitmasi bor."], ["cough", "yoʻtal", "He has a bad cough.", "Uning yoʻtali kuchli."], ["doctor", "shifokor", "Call a doctor.", "Shifokor chaqiring."], ["medicine", "dori", "Take this medicine.", "Bu dorini iching."], ["rest", "dam olmoq", "You need to rest.", "Dam olishingiz kerak."], ["healthy", "sogʻlom", "Fruit is healthy.", "Meva foydali."], ["tired", "charchagan", "I am tired today.", "Bugun charchaganman."]], "g": {"h": "Should va shouldn’t", "p": "Maslahat berish uchun ishlatiladi.", "r": [["You should", "You should sleep more. — Koʻproq uxlashingiz kerak."], ["You shouldn’t", "You shouldn’t smoke. — Chekmasligingiz kerak."], ["Should I ...?", "Should I call a doctor? — Shifokor chaqiraymi?"]], "tip": "Should dan keyin fe’l oʻzgarmaydi va to qoʻshilmaydi."}, "q": [["You ___ see a doctor.", ["should", "should to", "shoulds"], 0, "Should + fe’lning asosiy shakli."], ["You ___ smoke. It is bad for you.", ["should", "shouldn’t", "aren’t"], 1, "Zararli ish: shouldn’t."], ["I ___ a headache.", ["am", "have", "do"], 1, "Ogʻriq haqida: I have a headache."]], "s": [["Siz dam olishingiz kerak.", "You should rest"], ["Mening boshim ogʻriyapti.", "I have a headache"]]},
+{"t": "Hayotiy tajriba", "e": "Experiences", "lv": "B1", "w": [["ever", "biror marta", "Have you ever seen snow?", "Biror marta qor koʻrganmisiz?"], ["already", "allaqachon", "I have already eaten.", "Men allaqachon ovqatlandim."], ["yet", "hali", "She has not arrived yet.", "U hali kelmadi."], ["abroad", "chet elda, chet elga", "He has worked abroad.", "U chet elda ishlagan."], ["experience", "tajriba", "It was a great experience.", "Bu ajoyib tajriba boʻldi."], ["achieve", "erishmoq", "You can achieve your goal.", "Maqsadingizga erisha olasiz."], ["since", "-dan beri", "I have lived here since May.", "May oyidan beri shu yerda yashayman."], ["journey", "uzoq safar", "The journey was long.", "Safar uzoq davom etdi."]], "g": {"h": "Present Perfect", "p": "Hozirga bogʻliq tajriba yoki natija: have/has + fe’lning 3-shakli.", "r": [["I have seen", "Men koʻrganman."], ["ever / never", "Have you ever...? I have never..."], ["already / yet", "already — darak gapda, yet — inkor va savolda"], ["for / since", "for two years, since 2020"]], "tip": "Aniq oʻtgan vaqt aytilsa (yesterday), Past Simple ishlatiladi."}, "q": [["I have ___ that film.", ["see", "saw", "seen"], 2, "Have + 3-shakl: seen."], ["___ you ever been abroad?", ["Did", "Have", "Are"], 1, "Ever bilan Present Perfect: Have you ever...?"], ["She has lived here ___ 2020.", ["for", "since", "from"], 1, "Boshlanish nuqtasi: since."]], "s": [["Men hech qachon Londonda boʻlmaganman.", "I have never been to London"], ["Uy vazifangizni tugatdingizmi?", "Have you finished your homework"]]},
+{"t": "Kelajak rejalari", "e": "Future plans", "lv": "B1", "w": [["plan", "reja", "What is your plan?", "Rejangiz qanday?"], ["goal", "maqsad", "My goal is to speak English.", "Maqsadim inglizcha gapirish."], ["decide", "qaror qilmoq", "I cannot decide.", "Qaror qila olmayapman."], ["probably", "ehtimol", "It will probably rain.", "Ehtimol yomgʻir yogʻadi."], ["soon", "tez orada", "We will leave soon.", "Tez orada ketamiz."], ["improve", "yaxshilamoq", "I want to improve my English.", "Ingliz tilimni yaxshilamoqchiman."], ["save money", "pul jamgʻarmoq", "We need to save money.", "Pul jamgʻarishimiz kerak."], ["move", "koʻchib oʻtmoq", "They will move to Tashkent.", "Ular Toshkentga koʻchib oʻtishadi."]], "g": {"h": "Will va going to", "p": "Kelajak haqida gapirishning ikki yoʻli.", "r": [["am/is/are going to", "Oldindan qilingan reja: I am going to study."], ["will", "Shu zahoti qabul qilingan qaror: I will help you."], ["will", "Taxmin va vaʼda: It will rain. I will call."]], "tip": "Ikkalasidan keyin ham fe’lning asosiy shakli keladi."}, "q": [["I have bought the tickets. I ___ visit Khiva.", ["am going to", "will to", "going"], 0, "Oldindan qilingan reja: am going to."], ["The phone is ringing. I ___ answer it.", ["am going", "will", "going to"], 1, "Shu zahoti qaror: will."], ["She is going to ___ a new job.", ["looking for", "look for", "looks for"], 1, "Going to + asosiy shakl."]], "s": [["Men pul jamgʻarmoqchiman.", "I am going to save money"], ["Men senga yordam beraman.", "I will help you"]]},
+{"t": "Ish va majburiyatlar", "e": "Work and duties", "lv": "B1", "w": [["job", "ish, lavozim", "She has a new job.", "Uning yangi ishi bor."], ["salary", "maosh", "The salary is good.", "Maosh yaxshi."], ["interview", "ish suhbati", "I have an interview today.", "Bugun ish suhbatim bor."], ["boss", "boshliq", "My boss is kind.", "Boshligʻim mehribon."], ["colleague", "hamkasb", "He is my colleague.", "U mening hamkasbim."], ["deadline", "topshirish muddati", "The deadline is Friday.", "Topshirish muddati juma."], ["meeting", "yigʻilish", "The meeting starts at ten.", "Yigʻilish oʻnda boshlanadi."], ["apply", "ariza topshirmoq", "You can apply online.", "Onlayn ariza topshirsangiz boʻladi."]], "g": {"h": "Must, have to, don’t have to", "p": "Majburiyat va taqiqni ifodalaydi.", "r": [["must / have to", "I have to work. — Ishlashim kerak."], ["mustn’t", "You mustn’t be late. — Kechikish mumkin emas."], ["don’t have to", "You don’t have to come. — Kelishingiz shart emas."]], "tip": "Mustn’t — taqiq, don’t have to — shart emas."}, "q": [["It is a holiday. I ___ get up early.", ["mustn’t", "don’t have to", "doesn’t have to"], 1, "Shart emas: don’t have to."], ["You ___ smoke here. It is forbidden.", ["mustn’t", "don’t have to", "needn’t"], 0, "Taqiq: mustn’t."], ["He ___ to work on Saturdays.", ["must", "have", "has"], 2, "He bilan: has to."]], "s": [["Men hisobotni tugatishim kerak.", "I have to finish the report"], ["Siz kechikmasligingiz kerak.", "You must not be late"]]},
+{"t": "Tabiat va ekologiya", "e": "Environment", "lv": "B1", "w": [["environment", "atrof-muhit", "We care about the environment.", "Biz atrof-muhitga eʼtiborlimiz."], ["pollution", "ifloslanish", "Air pollution is a problem.", "Havo ifloslanishi muammo."], ["recycle", "qayta ishlashga topshirmoq", "We recycle paper.", "Biz qogʻozni qayta ishlashga topshiramiz."], ["waste", "chiqindi", "Plastic waste is dangerous.", "Plastik chiqindi xavfli."], ["protect", "himoya qilmoq", "Protect the animals.", "Hayvonlarni himoya qiling."], ["climate", "iqlim", "The climate is changing.", "Iqlim oʻzgaryapti."], ["forest", "oʻrmon", "The forest is quiet.", "Oʻrmon sokin."], ["plant", "ekmoq", "Let us plant a tree.", "Keling, daraxt ekaylik."]], "g": {"h": "First Conditional", "p": "Kelajakda boʻlishi mumkin boʻlgan shart.", "r": [["If + Present Simple", "If it rains,"], ["will + fe’l", "we will stay at home."], ["unless", "unless you hurry — agar shoshilmasangiz"]], "tip": "If qismida will ishlatilmaydi."}, "q": [["If it rains, we ___ at home.", ["stayed", "will stay", "staying"], 1, "Natija qismida will."], ["If you ___ trees, the air will be cleaner.", ["plant", "will plant", "planting"], 0, "If qismida Present Simple."], ["We will be late ___ we do not hurry.", ["unless", "if", "so"], 1, "Do not bilan if ishlatiladi."]], "s": [["Agar yomgʻir yogʻsa, biz uyda qolamiz.", "If it rains, we will stay at home"], ["Biz tabiatni himoya qilishimiz kerak.", "We must protect nature"]]},
+{"t": "Voqea hikoya qilish", "e": "Telling stories", "lv": "B1", "w": [["suddenly", "toʻsatdan", "Suddenly the door opened.", "Toʻsatdan eshik ochildi."], ["while", "...paytida", "I read while he slept.", "U uxlayotganida men kitob oʻqidim."], ["happen", "sodir boʻlmoq", "What happened?", "Nima boʻldi?"], ["notice", "payqamoq", "I did not notice it.", "Men buni payqamadim."], ["accident", "baxtsiz hodisa", "He saw an accident.", "U baxtsiz hodisani koʻrdi."], ["realize", "anglab yetmoq", "Then I realized my mistake.", "Keyin xatoimni angladim."], ["finally", "nihoyat", "Finally we got home.", "Nihoyat uyga yetdik."], ["strange", "gʻalati", "I heard a strange noise.", "Gʻalati shovqin eshitdim."]], "g": {"h": "Past Continuous", "p": "Oʻtmishda davom etayotgan ish: was/were + fe’l-ing.", "r": [["I was reading", "Men oʻqiyotgan edim."], ["They were walking", "Ular ketayotgan edi."], ["when", "I was sleeping when you called."], ["while", "While I was cooking, he arrived."]], "tip": "Davomli ish — Past Continuous, uni boʻlgan qisqa ish — Past Simple."}, "q": [["I ___ TV when you called.", ["watch", "was watching", "am watching"], 1, "Oʻtmishda davom etayotgan ish."], ["While they ___, it started to rain.", ["were walking", "are walking", "walks"], 0, "They bilan were + -ing."], ["What ___ you doing at eight yesterday?", ["did", "was", "were"], 2, "You bilan were."]], "s": [["Siz qoʻngʻiroq qilganingizda men uxlayotgan edim.", "I was sleeping when you called"], ["Toʻsatdan chiroq oʻchdi.", "Suddenly the light went out"]]},
+{"t": "Orzular va farazlar", "e": "Dreams", "lv": "B2", "w": [["imagine", "tasavvur qilmoq", "Imagine a better world.", "Yaxshiroq dunyoni tasavvur qiling."], ["wealthy", "badavlat", "He comes from a wealthy family.", "U badavlat oiladan."], ["opportunity", "imkoniyat", "This is a great opportunity.", "Bu ajoyib imkoniyat."], ["afford", "qurbi yetmoq", "I cannot afford it.", "Bunga qurbim yetmaydi."], ["challenge", "qiyin sinov", "I like a new challenge.", "Yangi sinovlarni yoqtiraman."], ["confident", "oʻziga ishongan", "She feels confident.", "U oʻziga ishonyapti."], ["advice", "maslahat", "Can you give me some advice?", "Maslahat bera olasizmi?"], ["take a risk", "tavakkal qilmoq", "Sometimes you must take a risk.", "Baʼzan tavakkal qilish kerak."]], "g": {"h": "Second Conditional", "p": "Hozir yoki kelajak haqidagi xayoliy shart.", "r": [["If + Past Simple", "If I had more time,"], ["would + fe’l", "I would travel."], ["If I were you", "Maslahat: If I were you, I would wait."]], "tip": "Rasmiy nutqda barcha shaxslar bilan were ishlatiladi."}, "q": [["If I ___ you, I would apologize.", ["am", "were", "will be"], 1, "Turgʻun ibora: If I were you."], ["If she had time, she ___ learn French.", ["will", "would", "is"], 1, "Natija qismida would."], ["What would you do if you ___ your job?", ["lost", "will lose", "would lose"], 0, "If qismida Past Simple."]], "s": [["Sizning oʻrningizda boʻlsam, rozi boʻlardim.", "If I were you, I would agree"], ["Mashina olishga qurbim yetmaydi.", "I cannot afford a car"]]},
+{"t": "Texnologiya", "e": "Technology", "lv": "B2", "w": [["device", "qurilma", "This device is small.", "Bu qurilma kichik."], ["invent", "ixtiro qilmoq", "Who invented the radio?", "Radioni kim ixtiro qilgan?"], ["develop", "ishlab chiqmoq", "They develop apps.", "Ular ilovalar ishlab chiqishadi."], ["network", "tarmoq", "The network is slow.", "Tarmoq sekin."], ["update", "yangilamoq", "Please update the program.", "Iltimos, dasturni yangilang."], ["privacy", "shaxsiy maxfiylik", "Privacy is important.", "Shaxsiy maxfiylik muhim."], ["research", "tadqiqot", "The research took a year.", "Tadqiqot bir yil davom etdi."], ["access", "kirish imkoni", "I have no internet access.", "Internetga kirish imkonim yoʻq."]], "g": {"h": "Passive Voice", "p": "Ishni kim bajargani muhim boʻlmaganda: be + fe’lning 3-shakli.", "r": [["is / are + V3", "English is spoken here."], ["was / were + V3", "The house was built in 2010."], ["will be + V3", "The report will be sent."], ["by", "It was written by a student."]], "tip": "Zamonni be fe’li koʻrsatadi."}, "q": [["This app ___ by many people.", ["uses", "is used", "using"], 1, "Majhul nisbat: is used."], ["The telephone ___ invented in the 19th century.", ["was", "is", "has"], 0, "Oʻtgan zamon: was invented."], ["The report will be ___ tomorrow.", ["send", "sending", "sent"], 2, "Will be + 3-shakl."]], "s": [["Tizim har kuni yangilanadi.", "The system is updated every day"], ["Uy 2010-yilda qurilgan.", "The house was built in 2010"]]},
+{"t": "Yangiliklar", "e": "News and reports", "lv": "B2", "w": [["announce", "eʼlon qilmoq", "They will announce the results.", "Ular natijalarni eʼlon qilishadi."], ["claim", "daʼvo qilmoq", "He claims he is right.", "U haqligini daʼvo qilyapti."], ["deny", "inkor etmoq", "She denied the story.", "U bu gapni inkor etdi."], ["mention", "tilga olmoq", "Did he mention the price?", "U narxni tilga oldimi?"], ["source", "manba", "What is your source?", "Manbangiz nima?"], ["reliable", "ishonchli", "This website is reliable.", "Bu sayt ishonchli."], ["according to", "...ga koʻra", "According to the map, it is near.", "Xaritaga koʻra, u yaqin."], ["rumour", "mish-mish", "It is only a rumour.", "Bu shunchaki mish-mish."]], "g": {"h": "Reported Speech", "p": "Birovning gapini oʻzlashtirib aytishda zamon odatda bir qadam orqaga suriladi.", "r": [["am / is → was", "“I am busy.” → She said she was busy."], ["will → would", "“I will come.” → He said he would come."], ["say / tell", "He said that... He told me that..."], ["Savol", "He asked where I lived. (soʻz tartibi darakdek)"]], "tip": "Tell dan keyin kimga aytilgani darrov keladi: told me."}, "q": [["“I am tired.” → He said he ___ tired.", ["be", "was", "were"], 1, "am → was."], ["She told ___ she was busy.", ["me", "to me", "for me"], 0, "Told me: to ishlatilmaydi."], ["He asked me where I ___.", ["lived", "did live", "do live"], 0, "Oʻzlashtirma savolda darak tartibi."]], "s": [["U band ekanini aytdi.", "She said she was busy"], ["Manbaga koʻra, bu rost.", "According to the source, it is true"]]},
+{"t": "Davom etayotgan ishlar", "e": "Ongoing actions", "lv": "B2", "w": [["recently", "yaqinda", "I have been busy recently.", "Yaqindan beri bandman."], ["lately", "soʻnggi paytda", "Have you seen him lately?", "Uni soʻnggi paytda koʻrdingizmi?"], ["effort", "saʼy-harakat", "It takes a lot of effort.", "Bu koʻp saʼy-harakat talab qiladi."], ["progress", "oʻsish, yutuq", "You are making progress.", "Siz oldinga siljiyapsiz."], ["practise", "mashq qilmoq", "Practise every day.", "Har kuni mashq qiling."], ["exhausted", "holdan toygan", "I am completely exhausted.", "Butunlay holdan toyganman."], ["habit", "odat", "Reading is a good habit.", "Kitob oʻqish yaxshi odat."], ["attend", "qatnashmoq", "I attend evening classes.", "Men kechki darslarga qatnayman."]], "g": {"h": "Present Perfect Continuous", "p": "Oʻtmishda boshlanib hozirgacha davom etayotgan ish: have/has been + fe’l-ing.", "r": [["I have been studying", "Anchadan beri oʻqiyapman."], ["She has been working", "U ishlab kelyapti."], ["How long ...?", "How long have you been waiting?"], ["for / since", "for an hour, since Monday"]], "tip": "Know, like kabi holat fe’llari odatda -ing olmaydi: I have known him for years."}, "q": [["I ___ English for two years now.", ["am studying", "have been studying", "study"], 1, "Hozirgacha davom: have been + -ing."], ["She is exhausted because she ___ all day.", ["has been working", "is work", "work"], 0, "She bilan has been working."], ["How long have you been ___ here?", ["wait", "waited", "waiting"], 2, "Have been + -ing."]], "s": [["Men ikki soatdan beri kutyapman.", "I have been waiting for two hours"], ["Soʻnggi paytda koʻp mashq qilyapsiz.", "You have been practising a lot lately"]]},
+{"t": "Afsus va xulosalar", "e": "Regrets", "lv": "B2", "w": [["regret", "afsuslanmoq", "I regret my words.", "Aytgan gaplarimdan afsusdaman."], ["mistake", "xato", "Everyone makes a mistake.", "Hamma xato qiladi."], ["miss", "ulgurmay qolmoq", "I do not want to miss the bus.", "Avtobusga kech qolishni xohlamayman."], ["succeed", "muvaffaqiyat qozonmoq", "You will succeed.", "Siz muvaffaqiyat qozonasiz."], ["fail", "uddalay olmaslik", "Do not be afraid to fail.", "Uddalay olmaslikdan qoʻrqmang."], ["prepare", "tayyorlanmoq", "We must prepare for the test.", "Testga tayyorlanishimiz kerak."], ["instead", "oʻrniga", "Take the train instead.", "Oʻrniga poyezdda boring."], ["otherwise", "aks holda", "Hurry, otherwise we will be late.", "Shoshiling, aks holda kech qolamiz."]], "g": {"h": "Third Conditional", "p": "Oʻtmishda boʻlmagan ish haqida faraz.", "r": [["If + had + V3", "If I had studied,"], ["would have + V3", "I would have passed."], ["should have + V3", "I should have called. — Qoʻngʻiroq qilishim kerak edi."]], "tip": "Aslida ish boshqacha boʻlgan: oʻqimaganman va oʻtmaganman."}, "q": [["If I ___ harder, I would have passed.", ["have studied", "had studied", "would study"], 1, "If qismida had + 3-shakl."], ["If we had left earlier, we ___ the train.", ["would have caught", "would catch", "caught"], 0, "Natija: would have + 3-shakl."], ["She would have helped if you had ___ her.", ["ask", "asking", "asked"], 2, "Had + asked."]], "s": [["Agar bilganimda, kelgan boʻlardim.", "If I had known, I would have come"], ["U imtihondan oʻta olmadi.", "He failed the exam"]]},
+{"t": "Akademik yozuv", "e": "Academic writing", "lv": "C1", "w": [["furthermore", "bundan tashqari", "Furthermore, the results were consistent.", "Bundan tashqari, natijalar bir xil edi."], ["whereas", "holbuki, aksincha", "Some prefer cities, whereas others prefer villages.", "Baʼzilar shaharni, boshqalar esa qishloqni afzal koʻradi."], ["evidence", "dalil", "There is little evidence for this claim.", "Bu daʼvoga dalil juda kam."], ["significant", "sezilarli", "There was a significant rise in prices.", "Narxlarda sezilarli oʻsish boʻldi."], ["assume", "taxmin qilmoq", "Do not assume that everyone agrees.", "Hamma rozi deb oʻylamang."], ["consequently", "natijada", "Consequently, sales fell.", "Natijada savdo kamaydi."], ["despite", "...ga qaramay", "Despite the rain, we went out.", "Yomgʻirga qaramay, tashqariga chiqdik."], ["outcome", "oqibat", "The outcome was unexpected.", "Oqibat kutilmagan edi."]], "g": {"h": "Bogʻlovchilar va qarama-qarshilik", "p": "Akademik matnda fikrlar bogʻlovchi soʻzlar bilan ulanadi. Despite va in spite of dan keyin ot yoki -ing keladi, toʻliq gap emas.", "r": [["although / even though", "Although it was cold, we swam. — keyin toʻliq gap keladi."], ["despite / in spite of", "Despite the cold, we swam. — keyin ot yoki -ing."], ["whereas / while", "Qarama-qarshilik: A is cheap, whereas B is expensive."], ["therefore / consequently", "Natija: He was ill; therefore, he stayed at home."]], "tip": "Despite of deb yozilmaydi: faqat despite yoki in spite of."}, "q": [["___ the heavy traffic, we arrived on time.", ["Although", "Despite", "However"], 1, "Despite + ot: despite the heavy traffic."], ["___ it was raining, they played football.", ["Despite", "In spite", "Although"], 2, "Although + toʻliq gap."], ["The first plan is cheap, ___ the second is expensive.", ["whereas", "despite", "therefore"], 0, "Qarama-qarshilik: whereas."]], "s": [["Yomgʻirga qaramay, biz tashqariga chiqdik.", "Despite the rain, we went out"], ["Natijada narxlar oshdi.", "Consequently, prices rose"]]},
+{"t": "Urgʻu uchun inversiya", "e": "Emphasis", "lv": "C1", "w": [["never before", "hech qachon oldin", "Never before had I felt so tired.", "Hech qachon bunchalik charchamagan edim."], ["scarcely", "zoʻrgʻa, endi", "Scarcely had we started when it rained.", "Endi boshlagan edik, yomgʻir yogʻdi."], ["not only", "nafaqat", "Not only is he smart, but he is also kind.", "U nafaqat aqlli, balki mehribon ham."], ["under no circumstances", "hech qanday sharoitda", "Under no circumstances should you open it.", "Hech qanday sharoitda uni ochmang."], ["hardly", "deyarli, zoʻrgʻa", "Hardly had she left when he called.", "U ketishi bilan u qoʻngʻiroq qildi."], ["seldom", "kamdan-kam", "Seldom do we eat out.", "Biz kamdan-kam tashqarida ovqatlanamiz."], ["only when", "faqat ... da", "Only when I arrived did I realise.", "Faqat yetib kelganimdagina angladim."], ["emphasis", "urgʻu", "This word adds emphasis.", "Bu soʻz urgʻu qoʻshadi."]], "g": {"h": "Inversiya: soʻz tartibining almashishi", "p": "Rasmiy nutqda inkor maʼnoli iboralar gap boshiga chiqsa, yordamchi fe’l ega oldiga oʻtadi, xuddi savoldagidek.", "r": [["Never / Seldom + yordamchi fe’l", "Never have I seen it. Seldom do we meet."], ["Hardly / Scarcely ... when", "Hardly had she left when he called."], ["Not only ... but also", "Not only is he smart, but he is also kind."], ["Under no circumstances", "Under no circumstances should you go."]], "tip": "Oddiy tartib: I have never seen it. Inversiya: Never have I seen it."}, "q": [["Never ___ such a beautiful place.", ["I have seen", "have I seen", "I saw"], 1, "Never gap boshida: Never have I seen."], ["Hardly ___ the house when it started to rain.", ["had we left", "we had left", "we left"], 0, "Hardly had we left ... when."], ["Not only ___ late, but he also forgot the keys.", ["he was", "was he", "is he was"], 1, "Not only was he late."]], "s": [["Men hech qachon bunday narsani koʻrmagan edim.", "Never had I seen such a thing"], ["U ketishi bilan u qoʻngʻiroq qildi.", "Hardly had she left when he called"]]},
+{"t": "Qarorlar va oqibatlar", "e": "Decisions", "lv": "C1", "w": [["implement", "amalga oshirmoq", "They will implement the plan.", "Ular rejani amalga oshirishadi."], ["delegate", "vazifa topshirmoq", "A good manager knows how to delegate.", "Yaxshi rahbar vazifa topshirishni biladi."], ["consequence", "oqibat", "Every choice has a consequence.", "Har bir tanlovning oqibati bor."], ["hindsight", "keyin tushunish", "In hindsight, it was a mistake.", "Keyin qarasak, bu xato edi."], ["overlook", "eʼtibordan qoldirmoq", "We overlooked an important detail.", "Biz muhim tafsilotni eʼtibordan qoldirdik."], ["resilient", "chidamli", "She is a resilient leader.", "U chidamli rahbar."], ["prioritise", "ustuvor qilmoq", "You must prioritise your tasks.", "Vazifalaringizni ustuvorlashtirishingiz kerak."], ["committed", "sodiq", "I am committed to this project.", "Men bu loyihaga sodiqman."]], "g": {"h": "Aralash shartli gaplar", "p": "Oʻtmishdagi shart hozirgi natijaga, yoki hozirgi holat oʻtmishdagi natijaga taʼsir qilganini bildiradi.", "r": [["If + Past Perfect, would + fe’l", "If I had taken the job, I would be rich now. — oʻtmish sharti, hozirgi natija"], ["If + Past Simple, would have + V3", "If I were braver, I would have said no. — hozirgi holat, oʻtmish natijasi"], ["Oddiy 3-shart bilan farqi", "If I had studied, I would have passed. — ikkalasi ham oʻtmishda"]], "tip": "Bir gapda oʻtmish va hozirgi vaqt belgilari (then, now) uchrasa, aralash shart boʻlishi mumkin."}, "q": [["If I had accepted the offer, I ___ in London now.", ["would live", "would have lived", "lived"], 0, "Oʻtmish sharti, hozirgi natija: would + fe’l."], ["If she were more careful, she ___ that mistake.", ["wouldn’t make", "wouldn’t have made", "won’t make"], 1, "Hozirgi holat, oʻtmish natijasi: would have + V3."], ["If we hadn’t missed the train, we ___ here now.", ["would have been", "would be", "were"], 1, "Hozirgi natija: would be."]], "s": [["Agar boshqacha qaror qilganimda, hozir baxtliroq boʻlardim.", "If I had decided differently, I would be happier now"], ["Agar chidamliroq boʻlsam, taslim boʻlmagan boʻlardim.", "If I were more resilient, I would not have given up"]]},
+{"t": "Fikr bildirish", "e": "Opinions", "lv": "C1", "w": [["controversial", "munozarali", "It is a controversial topic.", "Bu munozarali mavzu."], ["bias", "tarafkashlik", "The article shows bias.", "Maqolada tarafkashlik seziladi."], ["reasoning", "mantiq, asoslash", "I do not follow your reasoning.", "Mantiqingizni tushunmayapman."], ["concede", "tan olmoq", "I concede that you are right.", "Haqligingizni tan olaman."], ["debatable", "bahsli", "That point is debatable.", "Bu fikr bahsli."], ["persuasive", "ishontiruvchi", "She gave a persuasive speech.", "U ishontiruvchi nutq soʻzladi."], ["objective", "xolis", "Try to stay objective.", "Xolis boʻlishga harakat qiling."], ["viewpoint", "nuqtai nazar", "I respect your viewpoint.", "Nuqtai nazaringizni hurmat qilaman."]], "g": {"h": "Cleft gaplar: urgʻu berish", "p": "Gapning bir qismini ajratib koʻrsatish uchun It is ... that ... yoki What ... is ... qoliplari ishlatiladi.", "r": [["It was + ajratilgan qism + that", "It was Ali who broke the window. — aynan Ali."], ["What + gap + is ...", "What I need is more time. — Menga kerak narsa vaqt."], ["The reason why ... is that", "The reason why I left is that I was tired."], ["All I want is ...", "All I want is a quiet evening."]], "tip": "Odamga nisbatan that oʻrniga who ham ishlatiladi: It was Ali who ..."}, "q": [["___ I need is a good night’s sleep.", ["That", "What", "Which"], 1, "What I need is ... qolipi."], ["It was my brother ___ called me last night.", ["what", "who", "whose"], 1, "Odam uchun: It was ... who."], ["The reason why he left early ___ he was ill.", ["is that", "is what", "that is"], 0, "The reason why ... is that ..."]], "s": [["Menga kerak narsa koʻproq vaqt.", "What I need is more time"], ["Aynan u menga qoʻngʻiroq qildi.", "It was she who called me"]]},
+{"t": "Jamiyat va muammolar", "e": "Society", "lv": "C1", "w": [["inequality", "tengsizlik", "Inequality is growing.", "Tengsizlik kuchayib bormoqda."], ["sustainable", "barqaror", "We need sustainable energy.", "Bizga barqaror energiya kerak."], ["urbanisation", "urbanizatsiya", "Urbanisation is changing the country.", "Urbanizatsiya mamlakatni oʻzgartirmoqda."], ["welfare", "ijtimoiy taʼminot", "The state provides welfare.", "Davlat ijtimoiy taʼminot beradi."], ["enforce", "majburan bajartirmoq", "The police enforce the law.", "Politsiya qonunni bajartiradi."], ["widespread", "keng tarqalgan", "The problem is widespread.", "Muammo keng tarqalgan."], ["shortage", "tanqislik", "There is a shortage of water.", "Suv tanqisligi bor."], ["address", "hal qilishga kirishmoq", "We must address this issue.", "Biz bu masalani hal qilishimiz kerak."]], "g": {"h": "Majhul nisbatdagi xabar shakllari", "p": "Keng tarqalgan fikr yoki xabarni aytishda It is said that ... yoki He is said to ... qoliplari ishlatiladi.", "r": [["It is said that + gap", "It is said that prices will rise."], ["Ega + is said to + fe’l", "Prices are said to rise."], ["is said to have + V3", "He is said to have left. — oʻtmishdagi ish"], ["believed, reported, thought, expected", "The plan is expected to succeed."]], "tip": "Oʻtmishga oid xabarda to have + V3 ishlatiladi."}, "q": [["It is believed ___ the problem is widespread.", ["that", "what", "to"], 0, "It is believed that + gap."], ["The company is said ___ millions last year.", ["to lose", "to have lost", "losing"], 1, "Oʻtgan yilga oid: to have + V3."], ["The new law is expected ___ inequality.", ["reduce", "to reduce", "reducing"], 1, "is expected to + fe’l."]], "s": [["Muammo keng tarqalgan deb hisoblanadi.", "The problem is believed to be widespread"], ["Tengsizlik kuchayayotgani aytiladi.", "It is said that inequality is growing"]]}
+];
+/* Yangi darslar faqat oxiriga qoʻshiladi: saqlangan natija dars tartib raqamiga bogʻlangan */
+const EXTRA=[{"e": {"a": "Ingliz tilida gapda fe’l bo‘lishi shart. O‘zbekchada «Men talabaman» desak fe’l yashirin, inglizchada esa uni aytish kerak: am, is yoki are. Bu so‘zlar «ekan» degan bog‘lovchi — tenglik belgisi kabi: I = student.", "ex": [["I am a student.", "Men talabaman."], ["She is happy.", "U xursand."], ["They are at home.", "Ular uyda."]], "m": ["I student.", "I am a student.", "am/is/are tushib qolmasin."]}, "yt": "verb to be am is are", "kw": "to be am is are fe'l bo'lmoq salomlashish tanishish ekan"}, {"e": {"a": "Narsa kimniki ekanini aytish uchun my, your, his, her, our, their so‘zlarini otdan oldin qo‘ying. O‘zbekchadagi «-im, -ing, -i» qo‘shimchalariga o‘xshaydi, faqat inglizchada ot oldidan alohida so‘z bo‘lib keladi: my book — kitobim.", "ex": [["This is my sister.", "Bu mening opam."], ["Her name is Anna.", "Uning (ayol) ismi Anna."], ["Their house is big.", "Ularning uyi katta."]], "m": ["Me book.", "My book.", "Me emas, my ishlatiladi."]}, "yt": "possessive adjectives my your his her", "kw": "egalik olmoshlari mening sening uning bizning oila family my your his her"}, {"e": {"a": "Xonaga kirib «Mana, stol bor» desangiz — There is. Narsa bitta bo‘lsa is, bir nechta bo‘lsa are. Aslida bu «bor» so‘zining inglizchasi. Savol uchun is/are oldinga chiqadi: Is there ...?", "ex": [["There is a book on the table.", "Stol ustida bitta kitob bor."], ["There are two chairs.", "Ikkita stul bor."], ["Is there a bank near here?", "Shu yerda bank bormi?"]], "m": ["There is two books.", "There are two books.", "Ko‘plikda are ishlatiladi."]}, "yt": "there is there are", "kw": "there is there are bor mavjud raqamlar vaqt soat numbers time"}, {"e": {"a": "A/an — bitta sanaladigan narsa uchun. Unli tovushdan oldin an: an apple, an egg. Sanab bo‘lmaydigan yoki noaniq miqdor uchun some: some water. Oddiy qoida: bitta bo‘lsa a/an, «biroz» bo‘lsa some.", "ex": [["I eat an apple.", "Men bitta olma yeyman."], ["She wants some bread.", "U biroz non xohlaydi."], ["He has a sandwich.", "Unda bitta sendvich bor."]], "m": ["a water", "some water (yoki a glass of water)", "Suv sanalmaydi."]}, "yt": "a an some countable uncountable", "kw": "a an some artikl sanaladigan sanalmaydigan ovqat food article"}, {"e": {"a": "Har kuni yoki doim takrorlanadigan ishlar uchun. Fe’l o‘z holicha turadi, faqat he/she/it bilan oxiriga -s qo‘shiladi. Savol va inkorda do/does yordamchi bo‘ladi va -s shu yordamchiga o‘tadi: She works → Does she work?", "ex": [["I work every day.", "Men har kuni ishlayman."], ["He plays football on Sundays.", "U yakshanba kunlari futbol o‘ynaydi."], ["Does she like tea?", "U choy yoqtiradimi?"]], "m": ["She like tea.", "She likes tea.", "he/she/it bilan fe’lga -s qo‘shiladi."]}, "yt": "present simple", "kw": "present simple oddiy hozirgi zamon kundalik odat doim takrorlanadigan"}, {"e": {"a": "Hozir, aynan gapirayotgan paytda bo‘layotgan ish. Formulasi: am/is/are + fe’l-ing. O‘zbekchadagi «-yapman, -yapti» qo‘shimchasiga o‘xshaydi: reading — o‘qiyapman. Ko‘pincha now, at the moment so‘zlari bilan keladi.", "ex": [["I am reading now.", "Men hozir o‘qiyapman."], ["She is cooking dinner.", "U kechki ovqat tayyorlayapti."], ["Are they playing?", "Ular o‘ynayaptimi?"]], "m": ["I reading now.", "I am reading now.", "Yordamchi am/is/are tushmasin."]}, "yt": "present continuous", "kw": "present continuous hozirgi davomli zamon hozir -ing now at the moment"}, {"e": {"a": "Can — «qila olaman» yoki iltimos. Undan keyin fe’l o‘zgarmaydi: ham -s, ham to qo‘shilmaydi. Yo‘l so‘raganda Where is ...? deb so‘rang; javobda go straight (to‘g‘ri yuring), turn left/right (chapga/o‘ngga buriling) deyiladi.", "ex": [["I can swim.", "Men suza olaman."], ["Can you help me?", "Menga yordam bera olasizmi?"], ["Turn left at the bank.", "Bankda chapga buriling."]], "m": ["She cans swim.", "She can swim.", "can ga -s qo‘shilmaydi."]}, "yt": "can ability asking for directions", "kw": "can qobiliyat iltimos yo'l so'rash directions sayohat travel"}, {"e": {"a": "O‘tmishda boshlanib tugagan ish. To‘g‘ri fe’llarga -ed qo‘shiladi (play → played). Noto‘g‘rilar o‘zgacha shaklga ega (go → went) va ularni yodlash kerak. Savol va inkorda did ishlatiladi va fe’l yana asosiy shaklga qaytadi: Did you go?", "ex": [["I visited my aunt yesterday.", "Kecha xolamnikiga bordim."], ["We went to the park.", "Biz bog‘ga bordik."], ["Did you see him?", "Uni ko‘rdingizmi?"]], "m": ["Did you saw him?", "Did you see him?", "did dan keyin fe’l asosiy shaklda."]}, "yt": "past simple regular and irregular verbs", "kw": "past simple o'tgan zamon o'tmish ed noto'g'ri fe'llar irregular verbs"}, {"e": {"a": "Ikki narsani solishtirsangiz: qisqa so‘zga -er + than (cheaper than), uzun so‘zga more + than (more expensive than). Eng yuqori daraja uchun the + -est yoki the most. Yodlash kerak: good → better → the best.", "ex": [["This bag is cheaper than that one.", "Bu sumka anavisidan arzonroq."], ["She is more careful than me.", "U mendan ko‘ra ehtiyotkorroq."], ["It is the best shop.", "Bu eng yaxshi do‘kon."]], "m": ["more cheaper", "cheaper", "-er va more ni birga ishlatmang."]}, "yt": "comparatives and superlatives", "kw": "qiyosiy orttirma daraja solishtirish comparative superlative xarid shopping"}, {"e": {"a": "Maslahat berish: «...qilganingiz ma’qul». Should + fe’l (fe’l o‘zgarmaydi). Inkori shouldn’t — «qilmaganingiz ma’qul». Savol: Should I ...? — «...ishim kerakmi?».", "ex": [["You should rest.", "Dam olganingiz ma’qul."], ["You shouldn’t eat too much sugar.", "Ko‘p shakar yemaganingiz ma’qul."], ["Should I call a doctor?", "Shifokorni chaqiraymi?"]], "m": ["You should to rest.", "You should rest.", "should dan keyin to yo‘q."]}, "yt": "should and shouldn't giving advice", "kw": "should shouldn't maslahat advice sog'liq health"}, {"e": {"a": "O‘tmishdagi ish hozirgi vaqtga bog‘liq: tajriba yoki natija. have/has + fe’lning 3-shakli. Qachon bo‘lgani muhim emas — «bo‘lganmi, yo‘qmi» muhim. Aniq vaqt (yesterday, in 2019) aytilsa — Past Simple ishlatiladi.", "ex": [["I have visited Samarkand.", "Men Samarqandda bo‘lganman."], ["She has lost her keys.", "U kalitlarini yo‘qotgan (hozir yo‘q)."], ["Have you ever seen snow?", "Hech qor ko‘rganmisiz?"]], "m": ["I have seen him yesterday.", "I saw him yesterday.", "yesterday bilan Past Simple."]}, "yt": "present perfect", "kw": "present perfect tajriba natija have has 3-shakl ever never already yet for since"}, {"e": {"a": "Going to — oldindan rejalashtirilgan ish yoki ko‘rinib turgan belgi (qora bulut → yomg‘ir bo‘ladi). Will — shu paytda qilingan qaror, taxmin yoki va’da: I will help you. Ikkalasidan keyin fe’l asosiy shaklda.", "ex": [["I am going to study tonight.", "Bugun kechqurun o‘qishni rejalashtirganman."], ["It will rain tomorrow, I think.", "Menimcha, ertaga yomg‘ir yog‘adi."], ["I will help you.", "Sizga yordam beraman."]], "m": ["I will to go.", "I will go.", "will dan keyin to yo‘q."]}, "yt": "will vs going to future", "kw": "will going to kelajak zamon future reja plan"}, {"e": {"a": "Must — «shart» (gapiruvchining o‘z fikri). Have to — tashqi majburiyat (qoida, ish). Eng ko‘p chalkashadigan joy: mustn’t — mumkin emas (taqiq), don’t have to — shart emas (xohlasangiz qilasiz).", "ex": [["I must call my mother.", "Onamga qo‘ng‘iroq qilishim shart."], ["You mustn’t park here.", "Bu yerga mashina qo‘yish mumkin emas."], ["You don’t have to come.", "Kelishingiz shart emas."]], "m": ["You mustn’t come. (shart emas demoqchi bo‘lsangiz)", "You don’t have to come.", "mustn’t va don’t have to har xil ma’no beradi."]}, "yt": "must have to don't have to obligation", "kw": "must have to mustn't don't have to majburiyat ish work shart"}, {"e": {"a": "Haqiqatan bo‘lishi mumkin shart: If + hozirgi zamon, will + fe’l. Kelajak haqida gapirsangiz ham, if qismida will yozilmaydi — oddiy hozirgi zamon ishlatiladi. Unless = if ... not («agar ...masa»).", "ex": [["If it rains, we will stay home.", "Yomg‘ir yog‘sa, uyda qolamiz."], ["If you study, you will pass.", "O‘qisangiz, o‘tasiz."], ["Unless you hurry, you will be late.", "Shoshilmasangiz, kechikasiz."]], "m": ["If it will rain, we will stay.", "If it rains, we will stay.", "if dan keyin will qo‘yilmaydi."]}, "yt": "first conditional", "kw": "first conditional birinchi shart agar if unless tabiat ekologiya environment"}, {"e": {"a": "O‘tmishning ma’lum paytida davom etayotgan ish: was/were + fe’l-ing. Odatda ikki ish orasida ishlatiladi: uzoq davom etgan ish (Past Continuous) va uni to‘xtatgan qisqa ish (Past Simple). When — qisqa ish bilan, while — davomli ish bilan.", "ex": [["I was reading when you called.", "Siz qo‘ng‘iroq qilganda o‘qiyotgan edim."], ["They were walking in the park.", "Ular bog‘da sayr qilayotgan edi."], ["While she was cooking, he came.", "U ovqat pishirayotganda, u keldi."]], "m": ["I reading when you called.", "I was reading when you called.", "was/were tushib qolmasin."]}, "yt": "past continuous vs past simple", "kw": "past continuous o'tgan davomli zamon was were while when hikoya story"}, {"e": {"a": "Hozir yoki kelajakda real bo‘lmagan, xayoliy shart: If + Past Simple, would + fe’l. «Agar ... bo‘lsa edi, ... qilardim». Eslab qoling: if dan keyin would yozilmaydi, sizning o‘rningizda deyish uchun If I were you ishlatiladi.", "ex": [["If I had a car, I would drive.", "Mashinam bo‘lsa edi, haydagan bo‘lardim."], ["If I were you, I would wait.", "Sizning o‘rningizda bo‘lsam, kutardim."], ["What would you do if you won?", "Yutib olsangiz nima qilardingiz?"]], "m": ["If I would have money, I would buy it.", "If I had money, I would buy it.", "if dan keyin would yo‘q."]}, "yt": "second conditional", "kw": "second conditional ikkinchi shart xayoliy farazlar dreams would if i were you"}, {"e": {"a": "Ishni kim qilgani muhim bo‘lmaganda yoki noma’lum bo‘lganda ishlatiladi. Ish bajarilgan narsa gap boshiga chiqadi: be + fe’lning 3-shakli. Zamonni be fe’li ko‘rsatadi: is made, was made, will be made. Kim qilganini aytish kerak bo‘lsa, by qo‘shiladi.", "ex": [["English is spoken here.", "Bu yerda inglizcha gaplashiladi."], ["The window was broken yesterday.", "Deraza kecha sindirilgan."], ["The report will be finished soon.", "Hisobot tez orada tugatiladi."]], "m": ["The bridge built in 1998.", "The bridge was built in 1998.", "be fe’li tushib qolmasin."]}, "yt": "passive voice", "kw": "passive voice majhul nisbat be + 3-shakl texnologiya technology by"}, {"e": {"a": "Birovning gapini aytib berishda zamon odatda bir qadam «orqaga» suriladi: am/is → was, will → would. Say — «aytdi», tell — «kimgadir aytdi» (kimga ekani darrov keladi: told me).", "ex": [["She said she was tired.", "U charchaganini aytdi."], ["He told me he would call.", "U menga qo‘ng‘iroq qilishini aytdi."], ["I asked if she was ready.", "Tayyormisiz deb so‘radim."]], "m": ["He told that he was tired.", "He said that he was tired. / He told me that he was tired.", "told dan keyin kimga deyiladi."]}, "yt": "reported speech", "kw": "reported speech ko'chirma gap said told yangiliklar news indirect speech"}, {"e": {"a": "O‘tmishda boshlanib hozirgacha davom etayotgan ish: have/has been + fe’l-ing. Jarayonning o‘zi va davomiyligi muhim: for two hours, since morning. Savol: How long have you been ...?", "ex": [["I have been studying for two hours.", "Ikki soatdan beri o‘qiyapman."], ["She has been working here since 2020.", "U 2020-yildan beri shu yerda ishlaydi."], ["How long have you been waiting?", "Qancha vaqtdan beri kutyapsiz?"]], "m": ["I am studying since morning.", "I have been studying since morning.", "for/since bilan Perfect ishlatiladi."]}, "yt": "present perfect continuous", "kw": "present perfect continuous have been -ing for since davom etayotgan how long"}, {"e": {"a": "O‘tmishda bo‘lmagan narsaga afsus yoki o‘tgan voqeani o‘zgartirib o‘ylash: If + had + V3, would have + V3. «Agar o‘qiganimda, o‘tgan bo‘lardim» — lekin aslida o‘qimagan. Should have + V3 — «qilishim kerak edi (qilmadim)».", "ex": [["If I had studied, I would have passed.", "O‘qiganimda, o‘tgan bo‘lardim."], ["If she had left earlier, she wouldn’t have missed the train.", "U erta chiqqanida poyezddan qolmagan bo‘lardi."], ["I should have called you.", "Sizga qo‘ng‘iroq qilishim kerak edi."]], "m": ["If I would have known, I would have told you.", "If I had known, I would have told you.", "if dan keyin would yo‘q."]}, "yt": "third conditional", "kw": "third conditional uchinchi shart afsus regret had would have should have"}, {"e": {"a": "Bog‘lovchilar fikrlarni ulaydi. Although/even though + to‘liq gap («garchi»). Despite/in spite of + ot yoki -ing («...ga qaramay»). Whereas — qarama-qarshi fikr, therefore/consequently — natija («shuning uchun»). Qoida: bog‘lovchidan keyin nima kelishiga qarang.", "ex": [["Although it was cold, we swam.", "Sovuq bo‘lsa ham, suzdik."], ["Despite the cold, we swam.", "Sovuqqa qaramay, suzdik."], ["Prices rose; therefore, sales fell.", "Narxlar oshdi; shuning uchun savdo kamaydi."]], "m": ["Despite of the rain, we went out.", "Despite the rain / In spite of the rain, we went out.", "Despite of deb yozilmaydi."]}, "yt": "linking words although despite whereas therefore", "kw": "linking words bog'lovchilar although despite whereas therefore academic writing akademik yozuv ielts writing"}, {"e": {"a": "Rasmiy yoki kuchli urg‘u berishda inkor ma’noli so‘z (never, seldom, hardly, not only) gap boshiga chiqadi. Shunda savoldagidek tartib bo‘ladi: yordamchi fe’l ega oldiga o‘tadi. Oddiy: I have never seen it. Urg‘uli: Never have I seen it.", "ex": [["Never have I seen such a place.", "Bunday joyni hech qachon ko‘rmaganman."], ["Hardly had we left when it rained.", "Chiqishimiz bilan yomg‘ir yog‘di."], ["Not only is he smart, but he is also kind.", "U nafaqat aqlli, balki mehribon ham."]], "m": ["Never I have seen it.", "Never have I seen it.", "yordamchi fe’l ega oldiga o‘tadi."]}, "yt": "inversion negative adverbials never have I", "kw": "inversion inversiya urg'u emphasis never hardly not only seldom"}, {"e": {"a": "Ikki xil vaqt aralashadi. O‘tmishdagi sabab → hozirgi natija: If + had V3, would + fe’l. Yoki hozirgi holat → o‘tmishdagi natija: If + Past Simple, would have + V3. Gapdagi now, then kabi so‘zlarga qarang.", "ex": [["If I had taken the job, I would be rich now.", "Ishni olganimda, hozir boy bo‘lardim."], ["If she were braver, she would have said no.", "U jasurroq bo‘lsa, yo‘q degan bo‘lardi."], ["If we hadn’t missed the train, we would be here now.", "Poyezddan qolmaganimizda, hozir shu yerda bo‘lardik."]], "m": ["If I had taken it, I would have been rich now.", "If I had taken it, I would be rich now.", "now — hozirgi natija, shuning uchun would be."]}, "yt": "mixed conditionals", "kw": "mixed conditionals aralash shartli gaplar if had would qarorlar decisions"}, {"e": {"a": "Gapning bir qismini «yoritib» ko‘rsatish uchun: It was Ali who ... (aynan Ali), What I need is ... (menga kerak narsa aynan shu). Fikringizni kuchli va aniq bildirishning chiroyli usuli, ayniqsa yozma va rasmiy nutqda.", "ex": [["It was Ali who broke the window.", "Derazani aynan Ali sindirgan."], ["What I need is more time.", "Menga kerak narsa — ko‘proq vaqt."], ["The reason why I left is that I was tired.", "Ketganimning sababi — charchaganim."]], "m": ["It was Ali broke the window.", "It was Ali who broke the window.", "who yoki that qo‘yish kerak."]}, "yt": "cleft sentences it was who what i need is", "kw": "cleft cleft gaplar urg'u emphasis opinions fikr bildirish it is that what"}, {"e": {"a": "Keng tarqalgan fikr yoki xabarni aytishda kim aytgani muhim emas: It is said that ... yoki He is said to .... O‘tmishga oid bo‘lsa, is said to have + V3 ishlatiladi. Shunga o‘xshash fe’llar: believed, reported, thought, expected.", "ex": [["It is said that prices will rise.", "Narxlar oshishi aytilmoqda."], ["The company is said to have lost money.", "Kompaniya pul yo‘qotgan deyiladi."], ["The plan is expected to succeed.", "Reja muvaffaqiyatli bo‘lishi kutilmoqda."]], "m": ["He is said that he left.", "He is said to have left.", "said to + fe’l yoki said that + gap."]}, "yt": "passive reporting verbs it is said that he is said to", "kw": "passive reporting majhul nisbat is said believed reported jamiyat society"}];
+L.forEach((l,i)=>{const x=EXTRA[i]; l.g.e=x.e; l.yt=x.yt; l.kw=x.kw;});
+const CH={
+  lucy:["English with Lucy","@EnglishwithLucy","B1–C2 darajalar uchun lugʻat, grammatika va talaffuz darslari."],
+  bbc:["BBC Learning English","@bbclearningenglish","Video, mini-darslar va podkastlar: gapirish, tinglash va lugʻat."],
+  liz:["IELTS Liz","@ieltsliz","IELTS ga tayyorlanish boʻyicha bepul videolar va maslahatlar."],
+  engvid:["engVid","@EngVid","1000 dan ortiq bepul video: grammatika, lugʻat, talaffuz, IELTS va TOEFL."],
+  ec101:["EnglishClass101","@EnglishClass101","Ingliz tilidan audio va video darslar."],
+  bob:["Bob the Canadian","@Bobthecanadian","Ingliz tili darslari kanali."],
+  vanessa:["Speak English With Vanessa","@SpeakEnglishWithVanessa","Tabiiy va ravon gapirish boʻyicha bepul darslar, har juma yangi video."],
+  e2:["E2 IELTS","@E2IELTS","IELTS texnikasi: Writing, Listening, Speaking, Reading va mock testlar."]
+};
+const LVCH={A1:["ec101","bob","bbc"],A2:["ec101","bbc","vanessa"],B1:["lucy","bbc","engvid"],B2:["lucy","engvid","vanessa"],C1:["lucy","engvid","bbc"]};
+const ytUrl=q=>"https://www.youtube.com/results?search_query="+encodeURIComponent(q);
+const chLink=c=>'<a class="vlink" href="https://www.youtube.com/'+CH[c][1]+'" target="_blank" rel="noopener noreferrer"><span class="vt">'+esc(CH[c][0])+'</span><span class="small muted">'+esc(CH[c][2])+'</span></a>';
+const LEVELS=[["A1","Boshlangʻich","Endi boshlayapman yoki bir nechta soʻz bilaman."],["A2","Elementar","Oddiy gaplar tuza olaman."],["B1","Oʻrta","Kundalik mavzularda gaplasha olaman."],["B2","Yuqori oʻrta","Erkin gaplashaman, murakkab grammatikani oʻrganmoqchiman."],["C1","Ilgʻor","Murakkab mavzularda erkin va aniq gapiraman, akademik va rasmiy tilni oʻrganmoqchiman."]];
+const ofLevel = lv => L.map((l,i)=>i).filter(i=>L[i].lv===lv);
+const levelName = lv => (LEVELS.find(x=>x[0]===lv)||["",""])[1];
+/* ---------- Mock IELTS: original mashq materiallari, haqiqiy IELTS savollari emas ---------- */
+const mc=(q,o,a)=>({t:"mc",q,o,a}), tf=(q,a)=>({t:"mc",q,o:["True","False","Not Given"],a}), gap=(q,...a)=>({t:"gap",q,a});
+const MOCKS=[
+{name:"Mock 1",topic:"Kutubxona va shahar asalarilari",
+listen:{title:"Joining a library",lines:[
+[0,"Good morning, Greenfield Library. How can I help you?"],[1,"Hi, I would like to join the library."],[0,"Of course. Can I have your family name?"],[1,"It is Karimova. K, A, R, I, M, O, V, A."],[0,"Thank you. And your address?"],[1,"I live at twenty seven Lake Road, flat number five."],[0,"Are you a student?"],[1,"Yes, I study engineering at the city college."],[0,"Great. Students pay eight pounds a year. The normal price is fifteen."],[1,"That is good. How many books can I borrow?"],[0,"Up to six books at a time, and you can keep them for three weeks."],[1,"What happens if I return them late?"],[0,"There is a fine of twenty pence a day for each book."],[1,"Do you have a study room?"],[0,"Yes, it is on the second floor. You need to book it online."],[1,"Can I get my card today?"],[0,"Yes. Just bring a photo to the front desk."]],
+qs:[gap("Family name: ______","Karimova"),gap("Address: ______ Lake Road","27","twenty seven","twenty-seven"),gap("Flat number: ______","5","five"),gap("The caller studies ______ at college.","engineering"),mc("How much do students pay a year?",["£8","£15","£18"],0),gap("Maximum number of books at a time: ______","6","six"),mc("How long can books be kept?",["Two weeks","Three weeks","Six weeks"],1),mc("What is the daily fine for each late book?",["12 pence","20 pence","25 pence"],1),mc("Where is the study room?",["Ground floor","First floor","Second floor"],2),gap("To get a card, bring a ______ to the front desk.","photo","a photo","photograph")]},
+read:{title:"Bees on the Rooftops",paras:[
+"Five years ago, the city of Northbridge had only a handful of beekeepers. Today there are more than two hundred hives on the roofs of offices, schools and hotels. The change began when the city council offered free training to residents who wanted to keep bees.",
+"Supporters say that cities can be surprisingly good places for bees. Parks, gardens and balconies offer a wide variety of flowers that bloom at different times of the year. In some farming areas, by contrast, a single crop covers large fields, so food is plentiful for a few weeks and scarce afterwards. City gardeners also tend to use fewer chemicals than many farms.",
+"However, some scientists have raised concerns. Dr Helen Ward, who studies insects, argues that too many hives in one district can create competition for food. Honeybees may take most of the nectar and leave little for wild bees, which are often more important for local plants. In her view, planting more flowers would help nature more than adding more hives.",
+"The council has responded to these concerns. Since last spring, new beekeepers have had to register their hives, and no more than five hives are allowed on a single roof. The council has also given thousands of packets of flower seeds to households.",
+"For many residents, the project is about more than honey. Pupils at Hill Street School check their hives every week during the warmer months. Their teacher says that children who were once afraid of insects now explain to their parents why bees matter."],
+qs:[tf("Northbridge had more than two hundred hives five years ago.",1),tf("The training offered by the city council was free.",0),tf("Honey from Northbridge is sold in other countries.",2),tf("City gardeners tend to use fewer chemicals than many farms.",0),tf("Dr Ward believes that adding hives is the best way to help nature.",1),mc("In some farming areas, food for bees is",["available all year","plentiful for only a short time","better than in cities"],1),mc("According to Dr Ward, wild bees",["produce more honey","may not get enough nectar","prefer to live on roofs"],1),gap("No more than ______ hives are allowed on one roof.","five","5"),gap("The council gave households packets of flower ______.","seeds"),mc("Which is the best title for the passage?",["How to sell honey","City beekeeping: growth and concerns","Why children fear insects"],1)]},
+write:{table:{cap:"How students at one college travelled to class (%)",head:["Transport","2015","2025"],rows:[["Bus","45","30"],["Car","25","20"],["Bicycle","10","28"],["On foot","20","22"]]},
+t1:"Summarise the information in the table by selecting and reporting the main features, and make comparisons where relevant.",
+t2:"Some people believe that children should start learning a foreign language at primary school. Others think it is better to start at secondary school. Discuss both views and give your own opinion."},
+speak:{p1:["Where are you from?","What do you like about your home town?","Do you prefer mornings or evenings? Why?","How often do you read?"],cue:"Describe a book or film that you enjoyed.",points:["what it was","when you read or watched it","what it was about","and explain why you enjoyed it"],p3:["Why do some people prefer films to books?","How has technology changed the way people read?","Should libraries receive public money? Why?"]}},
+{name:"Mock 2",topic:"Velosiped sayohati va 4 kunlik ish haftasi",
+listen:{title:"Booking a bike tour",lines:[
+[0,"Hello, Riverside Bike Tours. How can I help?"],[1,"Hi, I want to book a tour for next month."],[0,"Sure. Which tour are you interested in?"],[1,"The lake tour, please."],[0,"That one runs on Tuesdays and Fridays."],[1,"I will take Friday, the fourteenth of June."],[0,"Fine. How many people?"],[1,"There will be four of us."],[0,"May I have your name?"],[1,"Daniel Brooks. B, R, O, O, K, S."],[0,"The tour starts at half past nine, from the train station."],[1,"How long does it take?"],[0,"About three hours, including a short break at a farm."],[1,"And the price?"],[0,"It is eighteen pounds per person. That includes the bike and a helmet."],[1,"Is lunch included?"],[0,"No, it is not, but we give everyone a bottle of water."],[1,"Can I pay now?"],[0,"You can pay a deposit of ten pounds today, and the rest on the day."]],
+qs:[mc("Which tour does the caller choose?",["City tour","Lake tour","Hill tour"],1),mc("Which day does he choose?",["Tuesday","Thursday","Friday"],2),gap("Date: ______ June","14","14th","fourteen","fourteenth"),gap("Number of people: ______","4","four"),gap("Surname: ______","Brooks"),mc("Where does the tour start?",["Bus station","Train station","Farm"],1),gap("The tour takes about ______ hours.","3","three"),mc("What is the price per person?",["£8","£18","£80"],1),mc("What is given to everyone?",["Lunch","A bottle of water","A jacket"],1),gap("Deposit to pay today: £______","10","ten")]},
+read:{title:"The Four-Day Week at Larkin Design",paras:[
+"In January last year, Larkin Design, a small company with forty employees, began an unusual experiment. Staff were asked to work four days instead of five while receiving the same salary. The director, Owen Larkin, said he would end the trial after six months if the quality of work fell.",
+"The first weeks were difficult. Employees tried to fit five days of tasks into four, and several said they felt more stressed than before. Managers then looked closely at how time was being spent. They found that long meetings were the biggest problem. Most meetings were cut to twenty-five minutes, and two hours each afternoon were set aside for work without interruptions.",
+"By the summer, the results had changed. The number of projects completed was almost the same as in the previous year, and the number of sick days had fallen by a third. In a staff survey, most employees said they were sleeping better. Many used the free day for family, study or exercise.",
+"Not everyone was satisfied. Some clients complained that they could not reach their usual contact on Fridays. The company solved this by dividing staff into two groups: one takes Monday off and the other takes Friday off.",
+"Mr Larkin has now made the arrangement permanent. He warns, however, that it may not suit every business. A shop or a hospital, he says, cannot simply close for a day, and would probably need to hire more people."],
+qs:[tf("Salaries were reduced during the trial.",1),tf("Some staff felt more stress at the beginning.",0),tf("Larkin Design was the first company in its country to try a four-day week.",2),tf("The number of sick days had increased by the summer.",1),tf("Mr Larkin thinks the system may not suit all businesses.",0),mc("What did managers find was the biggest problem?",["Long meetings","Old computers","Too many clients"],0),gap("Most meetings were cut to ______ minutes.","25","twenty-five","twenty five"),gap("The number of sick days fell by a ______.","third"),mc("How did the company deal with the clients’ complaints?",["Staff worked at weekends","Staff were divided into two groups","New managers were hired"],1),mc("According to Mr Larkin, a hospital would probably need to",["close for one day","hire more people","pay lower salaries"],1)]},
+write:{table:{cap:"Average hours per week spent on four activities in one town",head:["Activity","2010","2024"],rows:[["Watching TV","18","9"],["Using the internet","7","21"],["Exercising","3","5"],["Reading","6","4"]]},
+t1:"Summarise the information in the table by selecting and reporting the main features, and make comparisons where relevant.",
+t2:"Many companies are considering a four-day working week. Do the advantages of this change outweigh the disadvantages?"},
+speak:{p1:["Do you work or study?","What do you usually do at weekends?","Do you like cycling? Why or why not?","How do you usually travel around your town?"],cue:"Describe a journey that you remember well.",points:["where you went","who you went with","what happened on the way","and explain why you remember it"],p3:["Why do people enjoy travelling?","How has tourism changed in your country?","Should cars be banned from city centres?"]}},
+{name:"Mock 3",topic:"Muzey va maktabga piyoda borish",
+listen:{title:"A welcome talk at a museum",lines:[
+[0,"Good afternoon, everyone, and welcome to the Harbour Museum. My name is Sophie."],[0,"The museum opened in nineteen eighty seven, in an old fish market."],[0,"On the ground floor you will find our collection of model ships."],[0,"The first floor shows how people in the town lived a hundred years ago."],[0,"The photography exhibition is on the second floor, and it finishes at the end of this month."],[0,"There is a free guided tour at two o'clock and another one at four o'clock."],[0,"Each tour lasts about forty five minutes."],[0,"You may take photographs in most rooms, but please do not use a flash."],[0,"Large bags must be left in the lockers near the entrance. A locker costs one pound, and you get the coin back."],[0,"The cafe is next to the gift shop."],[0,"On your way out, please complete our short questionnaire. You could win a family ticket."]],
+qs:[gap("The guide’s name is ______.","Sophie","Sofie","Sophy"),gap("The museum opened in the year ______.","1987"),mc("What was the building before?",["A fish market","A school","A railway station"],0),mc("Where are the model ships?",["Ground floor","First floor","Second floor"],0),mc("What is on the second floor?",["Model ships","A photography exhibition","The cafe"],1),mc("When are the free tours?",["12:00 and 2:00","2:00 and 4:00","4:00 and 5:00"],1),gap("Each tour lasts about ______ minutes.","45","forty five","forty-five"),gap("Visitors must not use a ______.","flash"),mc("What is true about the lockers?",["They are free to use without a coin","The one pound coin is returned","They cost two pounds"],1),gap("Visitors could win a family ______.","ticket")]},
+read:{title:"The Walking Bus in Elmford",paras:[
+"Every school morning at ten past eight, a line of children in yellow jackets sets off from the corner of Mill Lane. They are members of the walking bus, a scheme in the town of Elmford in which pupils walk to school together along a fixed route, collecting others at marked stops. Two adult volunteers lead each group.",
+"The idea was proposed by a parent, Ruth Adeyemi, who was worried about the number of cars outside the school gates. At first only nine children joined. Within two years, there were four routes and more than one hundred and twenty pupils.",
+"Teachers report that children who walk arrive more awake and ready to learn. The head teacher is careful, however, not to claim that the scheme has improved test results, since the school also introduced a new reading programme during the same period.",
+"The biggest difficulty is finding volunteers. Many parents start work early and cannot help every day. To deal with this, the school asked retired residents to take part, and they now make up about half of the leaders. Each volunteer attends a short safety course before their first walk.",
+"Traffic near the school has fallen noticeably, and neighbours who once complained about parked cars have welcomed the change. The council is now considering whether to paint footprints on the pavements to encourage other schools to copy the idea."],
+qs:[tf("The group leaves Mill Lane at ten past eight.",0),tf("A teacher first suggested the walking bus.",1),tf("Families pay a small fee to join the scheme.",2),tf("The head teacher says the scheme has definitely raised test results.",1),tf("Volunteers attend a safety course before leading a walk.",0),gap("At first only ______ children joined.","nine","9"),gap("Within two years there were ______ routes.","four","4"),mc("What is the biggest difficulty?",["Bad weather","Finding volunteers","The cost of jackets"],1),mc("About half of the leaders are now",["teachers","older pupils","retired residents"],2),mc("The council is considering",["building a new school","painting footprints on pavements","banning all cars"],1)]},
+write:{table:{cap:"Visitors to three museums (thousands)",head:["Museum","2018","2024"],rows:[["Harbour","40","65"],["City History","90","70"],["Science","55","110"]]},
+t1:"Summarise the information in the table by selecting and reporting the main features, and make comparisons where relevant.",
+t2:"Some people think that all children who live near their school should walk or cycle there. To what extent do you agree or disagree?"},
+speak:{p1:["What is your neighbourhood like?","Do you enjoy visiting museums? Why or why not?","What kind of exercise do you like?","Did you walk to school as a child?"],cue:"Describe a place in your town that you like to visit.",points:["where it is","how often you go there","what you do there","and explain why you like it"],p3:["Should museums be free for everyone?","How can towns encourage people to walk more?","Is it important to learn about local history?"]}},
+{name:"Mock 4",topic:"Oshpazlik kursi va oʻsmirlar uyqusi",
+listen:{title:"Booking a cooking course",lines:[
+[0,"Good evening, Oakfield Community College, evening classes. How can I help?"],[1,"Hello. I saw an advert for your cooking course. Is there still space?"],[0,"Yes, a few places are left. The course starts on the ninth of September."],[1,"Which day of the week is it?"],[0,"Wednesdays, from half past six to half past eight in the evening."],[1,"And how many weeks does it last?"],[0,"Eight weeks. The fee is ninety five pounds, and that includes all the ingredients."],[1,"That sounds reasonable. Do I need to bring anything?"],[0,"Just an apron and a container to take your food home. You will also need to buy a knife set in the first week, but the teacher will give advice."],[1,"What kind of food will we cook?"],[0,"The first four weeks are Italian dishes. After that you move on to Thai food."],[1,"Wonderful. Please put me down. My name is Priya Nair. That is N, A, I, R."],[0,"Thank you, Ms Nair. You will receive an email this week with the details."]],
+qs:[mc("The course starts in",["August","September","October"],1),gap("Day of the week: ______","Wednesday","Wednesdays"),gap("Start time: ______ in the evening","6.30","6:30","six thirty","half past six"),gap("Length of the course: ______ weeks","8","eight"),mc("What is the fee?",["£59","£95","£159"],1),mc("The fee includes",["a knife set","an apron","all the ingredients"],2),gap("Students should bring an ______ and a container.","apron","an apron"),mc("What must students buy in the first week?",["A recipe book","A knife set","A chef’s hat"],1),mc("In the last four weeks students will cook",["Italian food","Thai food","French food"],1),gap("Family name: ______","Nair")]},
+read:{title:"Should School Start Later?",paras:[
+"In many countries, secondary schools begin before eight o’clock in the morning. Yet sleep researchers say that this timetable may not suit teenagers. During adolescence the body clock shifts, so young people feel sleepy later at night and naturally wake up later in the morning. Experts suggest that most teenagers need between eight and ten hours of sleep each night.",
+"In the district of Maple Valley, a group of schools tested a later start. For one year, about three thousand students began lessons at 8.45 am instead of 7.30 am. At the end of the year, students reported that they slept almost an hour longer on school nights. Teachers noticed fewer students arriving late, and the number of days missed through illness fell slightly.",
+"However, the change was not welcomed by everyone. Sports coaches complained that matches now finished after dark, and some students found it harder to take part-time jobs after school. Several parents also said that an early start had suited their working hours, because they could drop their children at school on the way to work.",
+"The head teacher of one Maple Valley school, Mr Okafor, believes the benefits outweigh the problems. ‘Students are calmer in the morning,’ he says. ‘It takes a few months to change habits, but most families adapt.’ He adds that the school now offers an after-school club for students whose parents leave home early.",
+"Researchers stress that a later start is only one part of the answer. Teenagers should also avoid screens for an hour before bed and keep regular sleep times at weekends. As one researcher put it, school timetables are easy to change, but sleep habits are not."],
+qs:[tf("Most teenagers need between eight and ten hours of sleep, according to experts.",0),tf("The Maple Valley trial lasted two years.",1),tf("Exam results improved in the Maple Valley schools.",2),tf("Teachers noticed fewer students arriving late.",0),tf("All parents supported the later start.",1),mc("Why did some sports coaches complain?",["Students stopped training","Matches finished after dark","The school day ended earlier"],1),mc("Why did some parents prefer the early start?",["It was cheaper","Their children liked it","It matched their working hours"],2),gap("The school now offers an after-school ______ for students whose parents leave home early.","club"),gap("Teenagers should avoid ______ for an hour before bed.","screens","screen"),mc("What is the writer’s main purpose?",["To compare sports in different schools","To report a trial of later school start times","To advise parents on buying alarm clocks"],1)]},
+write:{table:{cap:"Average weekly time spent online by age group (hours)",head:["Age group","2010","2024"],rows:[["13–17","12","24"],["18–34","15","27"],["35–54","9","18"],["55+","3","10"]]},
+t1:"Summarise the information in the table by selecting and reporting the main features, and make comparisons where relevant.",
+t2:"Some people think that governments should spend money on public transport rather than on building new roads. To what extent do you agree or disagree?"},
+speak:{p1:["What do you usually have for breakfast?","Do you like cooking? Why or why not?","How do you usually travel to work or school?","What time do you usually go to bed?"],cue:"Describe a meal that you enjoyed cooking or eating.",points:["what the meal was","who you ate or cooked it with","how it tasted","and explain why it was memorable"],p3:["Why do some people eat at home more than in restaurants?","Should schools teach children to cook?","How have eating habits changed in your country?"]}},
+{name:"Mock 5",topic:"Sayohatni rejalash va yoʻqolib borayotgan tillar",
+listen:{title:"Planning a family holiday",lines:[
+[0,"Good morning, Bluewave Travel. Can I help you?"],[1,"Yes, I would like to book a holiday for my family."],[0,"Of course. Where would you like to go?"],[1,"We are thinking of Portugal."],[0,"Lovely. When do you want to travel?"],[1,"In the last week of July, for ten days."],[0,"How many people are travelling?"],[1,"Five of us: two adults and three children, aged six, nine and thirteen."],[0,"I would suggest a house near the beach in the south. It has three bedrooms and a small pool."],[1,"What does it cost?"],[0,"It is six hundred pounds a week, and ten days will be eight hundred and fifty."],[1,"Is it far from the airport?"],[0,"About forty minutes by car. You can hire a car at the airport for forty pounds a day."],[1,"Does the house have wifi?"],[0,"Yes, but only in the living room."],[1,"Good. Can I pay a deposit today?"],[0,"Yes, the deposit is twenty percent. The rest is due six weeks before departure."]],
+qs:[gap("Destination: ______","Portugal"),mc("When do they want to travel?",["Early July","Mid August","The last week of July"],2),gap("Length of stay: ______ days","10","ten"),gap("Number of children: ______","3","three"),mc("How old is the youngest child?",["Six","Nine","Thirteen"],0),gap("Number of bedrooms: ______","3","three"),mc("What is the price for ten days?",["£600","£850","£950"],1),gap("Journey from the airport: about ______ minutes by car","40","forty"),mc("Where is wifi available?",["In every room","Only by the pool","Only in the living room"],2),mc("The deposit is",["10 percent","20 percent","50 percent"],1)]},
+read:{title:"Saving Small Languages",paras:[
+"There are about seven thousand languages in the world, but nearly half of them are at risk of disappearing. Linguists estimate that, on average, one language falls silent every few months, usually when its last fluent speaker dies without having passed it on.",
+"Why do languages disappear? In most cases, families choose to speak a language that seems more useful for education and work. Within a single generation, children may stop learning the language of their grandparents. Migration to cities and the influence of television and the internet speed up this change.",
+"Yet many communities refuse to give up. In New Zealand, schools run by Maori communities teach children entirely in their own language, and the number of young speakers has grown. In Wales, road signs, television channels and public offices use Welsh alongside English, and the language has stabilised.",
+"Technology can help too. Some projects record elders telling stories, then store the recordings in online archives. Others have created keyboards and phone apps for small languages, so that young people can send messages in the language of their community.",
+"However, experts warn that archives alone are not enough. A language survives only if people use it every day: at home, in shops and online. For this reason, many linguists argue that the most effective support is to make speaking the language a normal, valued part of young people’s lives."],
+qs:[tf("Almost half of the world’s languages may disappear.",0),tf("Languages usually disappear because governments ban them.",2),tf("Television and the internet can speed up language change.",0),tf("The number of young Maori speakers has fallen.",1),tf("Welsh is used on road signs.",0),mc("According to paragraph 2, why do families stop using a language?",["They move to smaller villages","They prefer a language that is useful for school and work","They cannot afford books"],1),gap("Some projects record ______ telling stories.","elders"),mc("What do experts say about online archives?",["They are too expensive","They should replace schools","They are not enough on their own"],2),gap("A language survives only if people use it every ______.","day"),mc("Which is the best title for the passage?",["The history of Welsh television","Why small languages matter and how communities keep them alive","How to learn seven thousand words"],1)]},
+write:{table:{cap:"Visitors to a national park by season (thousands)",head:["Season","2005","2023"],rows:[["Spring","42","65"],["Summer","120","148"],["Autumn","55","81"],["Winter","18","47"]]},
+t1:"Summarise the information in the table by selecting and reporting the main features, and make comparisons where relevant.",
+t2:"Some people believe that international tourism harms local cultures. Others think it brings important benefits. Discuss both views and give your own opinion."},
+speak:{p1:["Do you like travelling? Why?","What was your last holiday like?","Which languages do you speak?","Do you prefer to travel alone or with other people?"],cue:"Describe a place you would like to visit in the future.",points:["where it is","how you learned about it","what you would do there","and explain why you want to go"],p3:["How does tourism change small towns?","Why is it useful to learn a foreign language?","Should governments protect minority languages?"]}},
+{name:"Mock 6",topic:"Talaba yotoqxonasi va dengiz oʻtlari",
+listen:{title:"Finding student accommodation",lines:[
+[0,"Student housing office, good afternoon."],[1,"Hi, I am looking for a room for the new academic year."],[0,"Sure. Are you a first year student?"],[1,"No, I am starting my second year. My name is Marcus Lindqvist."],[0,"Could you spell your surname, please?"],[1,"L, I, N, D, Q, V, I, S, T."],[0,"Thank you. Do you prefer a shared flat or a single room in a hall?"],[1,"A shared flat, please, with no more than three other people."],[0,"We have one in Park Street. It is fifteen minutes on foot from the main campus."],[1,"How much is the rent?"],[0,"It is four hundred and twenty pounds a month, and bills are included."],[1,"Is there a washing machine?"],[0,"Yes, in the kitchen. There is also a bike shed at the back."],[1,"Can I view it before I decide?"],[0,"Yes. The next viewing is on Thursday at eleven in the morning."],[1,"Great. I will come."],[0,"Please bring your student card and a reference letter."]],
+qs:[gap("Surname: ______","Lindqvist"),mc("Marcus is now in his",["first year","second year","final year"],1),mc("What type of accommodation does he prefer?",["A single room in a hall","A flat on his own","A shared flat"],2),gap("Maximum number of other people in the flat: ______","3","three"),gap("Location: ______ Street","Park"),gap("Walking time to campus: ______ minutes","15","fifteen"),mc("What is the monthly rent?",["£320","£420","£520"],1),mc("What is included in the rent?",["Cleaning","Internet only","Bills"],2),mc("When is the next viewing?",["Thursday at 11 am","Thursday at 1 pm","Friday at 11 am"],0),gap("He should bring his student card and a ______ letter.","reference")]},
+read:{title:"The Surprising Uses of Seaweed",paras:[
+"For centuries, coastal communities have gathered seaweed to eat and to feed to animals. Today, however, scientists and businesses are discovering that this simple plant has many more uses. Seaweed grows quickly, needs no fresh water or fertiliser, and can be farmed in the sea itself.",
+"One of the most promising uses is food packaging. Several companies now make small bags from seaweed that dissolve in water or can be eaten along with the product inside. Because the material breaks down naturally within weeks, supporters believe it could reduce the amount of plastic that ends up in the ocean.",
+"Seaweed is also being tested as a feed for cattle. Researchers have found that adding a small amount to the animals’ diet can cut the methane they produce, a gas that contributes to climate change. However, farmers worry about the cost, as harvesting enough seaweed for millions of cattle would require large new farms at sea.",
+"Not everyone is convinced that seaweed farming is entirely harmless. Some marine biologists point out that very large farms could change the flow of water and affect local fish. They recommend small, carefully monitored projects before the industry expands.",
+"Even so, interest continues to grow. In several countries, young entrepreneurs have launched seaweed snacks, cosmetics and fertilisers. For coastal towns with a declining fishing industry, seaweed may offer a new source of jobs."],
+qs:[tf("Seaweed needs fresh water to grow.",1),tf("Some seaweed packaging can be eaten.",0),tf("Seaweed packaging is cheaper than plastic.",2),tf("Seaweed in cattle feed may reduce methane.",0),tf("All marine biologists support very large seaweed farms.",1),mc("Why are farmers worried about seaweed feed?",["It makes cattle ill","It tastes bad","Producing enough would need large new sea farms"],2),mc("What do some marine biologists recommend?",["Banning seaweed farming","Starting with small, monitored projects","Moving all farms onto land"],1),gap("Seaweed packaging breaks down naturally within ______.","weeks"),gap("Seaweed may offer jobs to coastal towns with a declining ______ industry.","fishing"),mc("The writer’s attitude to seaweed is",["entirely negative","cautiously positive","completely uninterested"],1)]},
+write:{table:{cap:"Average monthly rent for a one-bedroom flat (£)",head:["City","2010","2024"],rows:[["Birchford","380","610"],["Calder","450","720"],["Dunmere","320","415"],["Eastham","510","690"]]},
+t1:"Summarise the information in the table by selecting and reporting the main features, and make comparisons where relevant.",
+t2:"Some people think that university education should be free for all students. Others think that students should pay for it. Discuss both views and give your own opinion."},
+speak:{p1:["Where do you live now?","What do you like about your home?","Do you prefer living alone or with other people?","How do you spend your weekends?"],cue:"Describe a journey that you remember well.",points:["where you went","who you travelled with","what happened during the journey","and explain why you remember it"],p3:["Why do people choose to travel by train or by plane?","Is it better to study in your own country or abroad?","How might transport change in the future?"]}},
+{name:"Mock 7",topic:"Jamoat bogʻi va choy tarixi",
+listen:{title:"A radio programme about a community garden",lines:[
+[0,"Welcome to Local Voices. Today I am visiting the Elm Street Community Garden. With me is the manager, Rosa Kelly."],[1,"Thank you for coming. We started the garden six years ago on an empty car park."],[0,"How many people take part now?"],[1,"About ninety volunteers, and we have a waiting list for plots."],[0,"What do you grow?"],[1,"Mostly vegetables, such as tomatoes, beans and carrots. We also have a small area for herbs."],[0,"Is the produce sold?"],[1,"No, volunteers share it, and any extra goes to the local food bank on Fridays."],[0,"What are the main challenges?"],[1,"Water. We collect rain from the roof of the hut, but in summer it is not enough."],[0,"And what are your plans?"],[1,"We want to build a greenhouse next spring, and we need to raise two thousand pounds."],[0,"How can listeners help?"],[1,"Come to our open day on the first Saturday of June. There will be workshops for children."]],
+qs:[gap("The garden is on a former ______.","car park"),gap("The garden started ______ years ago.","6","six"),gap("Number of volunteers: about ______","90","ninety"),mc("Which area of the garden is small?",["Vegetables","Herbs","Flowers"],1),mc("What happens to the extra produce?",["It is sold at a market","It is thrown away","It goes to a food bank"],2),gap("Extra food goes to the food bank on ______.","Fridays","Friday"),mc("What is the main challenge?",["Lack of volunteers","High prices","Not enough water in summer"],2),gap("The greenhouse will be built next ______.","spring"),gap("The garden needs to raise £______","2000","2,000","two thousand"),mc("When is the open day?",["The first Saturday of June","The last Sunday of June","The first Saturday of July"],0)]},
+read:{title:"Tea: From Medicine to Everyday Drink",paras:[
+"Tea is the most widely consumed drink in the world after water, yet its origins are surprisingly humble. According to Chinese legend, leaves from a wild tea tree blew into a pot of boiling water almost five thousand years ago. Whether or not the story is true, early records show that tea was first used as a medicine.",
+"By the eighth century, drinking tea had become a social habit in China, and monks played an important role in spreading it. Tea reached Japan, where it developed into a formal ceremony, and later travelled along trade routes to the Middle East and Europe.",
+"In Britain, tea was at first a luxury for the wealthy because of its high price and heavy taxes. Only in the nineteenth century, when plantations in India made tea cheaper, did it become a drink for ordinary families. Factory workers, in particular, welcomed a hot, sweet drink that gave them energy.",
+"Today, different cultures prepare tea in very different ways. In some countries it is served strong with milk and sugar, while in others people drink it green and without sweetness. In Central Asia, tea is often shared from a teapot as a sign of hospitality, and refusing it may seem impolite.",
+"Scientists continue to study the health effects of tea. Some research suggests that regular tea drinkers may have a lower risk of certain illnesses, but experts say that the evidence is not yet strong enough to make firm claims."],
+qs:[tf("Tea was originally used as a medicine.",0),tf("The legend says the tea leaves fell into cold water.",1),tf("Monks helped to spread tea drinking in China.",0),tf("Tea became cheaper in Britain because of plantations in India.",0),tf("Tea is more popular than coffee in Central Asia.",2),mc("Who first drank tea in Britain?",["Factory workers","Sailors","Wealthy people"],2),mc("How did tea develop in Japan?",["It was banned","It became a formal ceremony","It was used only as medicine"],1),gap("In Britain, tea was at first expensive because of heavy ______.","taxes","tax"),gap("Refusing tea in Central Asia may seem ______.","impolite","rude"),mc("What do experts say about the health benefits of tea?",["They are fully proven","There are none","The evidence is not yet strong enough for firm claims"],2)]},
+write:{table:{cap:"Visitors to a science museum by age group (thousands)",head:["Age group","2012","2024"],rows:[["Under 12","85","92"],["12–17","40","66"],["18–59","70","74"],["60+","22","58"]]},
+t1:"Summarise the information in the table by selecting and reporting the main features, and make comparisons where relevant.",
+t2:"Technology has made life easier, but it has also created new problems. Discuss both sides and give your own opinion."},
+speak:{p1:["Is there a garden or a park near your home?","Do you like drinking tea? Why or why not?","What do you usually do in your free time?","How do you learn new things?"],cue:"Describe a time when you helped someone.",points:["who you helped","what you did","how the person felt","and explain why you remember it"],p3:["Why do some people enjoy volunteering?","Should schools encourage students to help in the community?","How can technology help people work together?"]}}
+];
+const ALL = L.flatMap((l,i)=>l.w.map(w=>({w,i})));
+const canSpeak = "speechSynthesis" in window;
+const SPK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 9a4 4 0 010 6M19.5 6.5a8 8 0 010 11"/></svg>';
+const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(!REDUCED) document.documentElement.classList.add("anim");
+const $ = s => document.querySelector(s);
+function tween(el,from,to,dur){
+  const t0=performance.now(); el.textContent=from;
+  const step=t=>{const k=Math.min(1,(t-t0)/dur); el.textContent=Math.round(from+(to-from)*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(step)};
+  requestAnimationFrame(step);
+}
+function setNum(el,v){
+  if(String(el.dataset.v)===String(v)) return;
+  const from=+el.textContent||0; el.dataset.v=v;
+  if(REDUCED||from===v) el.textContent=v; else tween(el,from,v,800);
+}
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuffle = a => { a=[...a]; for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]} return a; };
+function say(t){ if(!canSpeak) return; speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(t); u.lang="en-US"; u.rate=.85; speechSynthesis.speak(u); }
+const sayBtn = t => canSpeak ? '<button class="say" type="button" data-say="'+esc(t)+'" aria-label="Talaffuzni eshitish: '+esc(t)+'">'+SPK+'</button>' : "";
+
+/* ---------- natija ---------- */
+const KEY="sozboshi-v1";
+const SHOP={
+  skin:[["","Zumrad","Asosiy mavzu: krem va zumrad yashil.",0,"#0e6b4a"],["sea","Dengiz","Moviy mavzu: tinch va salqin ranglar.",250,"#1f56b8"],["rose","Gilos","Qizil-pushti mavzu: iliq ranglar.",250,"#b3203f"],["violet","Binafsha","Binafsha mavzu: chuqur va jiddiy.",250,"#6b3fc4"],["sun","Quyosh","Oltin-sariq mavzu: yorqin va iliq.",250,"#9a5b00"]],
+  av:[["","Shaftoli","Asosiy avatar rangi.",0,"#ee7b4d"],["sky","Osmon","Havorang avatar.",100,"#5aa9ff"],["lilac","Gulxayri","Binafsha avatar.",100,"#b79bff"],["mint","Yalpiz","Yashil avatar.",100,"#55d6a0"]],
+  freeze:80, freezeMax:3
+};
+const SHOPIDS=new Set([...SHOP.skin.filter(x=>x[0]).map(x=>"skin:"+x[0]),...SHOP.av.filter(x=>x[0]).map(x=>"av:"+x[0])]);
+const day = (off=0) => { const d=new Date(); d.setDate(d.getDate()+off); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); };
+const clean = o => {
+  const r={best:{},mock:{},bonus:0,streak:0,last:"",name:"",level:"",ts:0,spent:0,owned:[],skin:"",av:"",freeze:0}; if(!o||typeof o!=="object") return r;
+  MOCKS.forEach((_,i)=>["l","r"].forEach(k=>{const v=o.mock&&o.mock[i+k]; if(typeof v==="number"&&v>=0) r.mock[i+k]=Math.min(10,Math.round(v));}));
+  if(typeof o.name==="string") r.name=o.name.trim().slice(0,30); if(LEVELS.some(x=>x[0]===o.level)) r.level=o.level; r.ts=Math.max(0,Number(o.ts)||0);
+  L.forEach((_,i)=>{const v=Number(o.best&&o.best[i]); if(v>0) r.best[i]=Math.min(100,Math.round(v));});
+  r.bonus=Math.max(0,Math.round(Number(o.bonus)||0)); r.streak=Math.max(0,Math.round(Number(o.streak)||0));
+  r.spent=Math.max(0,Math.round(Number(o.spent)||0)); r.freeze=Math.min(SHOP.freezeMax,Math.max(0,Math.round(Number(o.freeze)||0)));
+  if(Array.isArray(o.owned)) r.owned=[...new Set(o.owned.filter(x=>SHOPIDS.has(x)))];
+  if(SHOP.skin.some(x=>x[0]===o.skin&&(!x[0]||r.owned.includes("skin:"+x[0])))) r.skin=o.skin;
+  if(SHOP.av.some(x=>x[0]===o.av&&(!x[0]||r.owned.includes("av:"+x[0])))) r.av=o.av;
+  if(/^\d{4}-\d\d-\d\d$/.test(o.last)) r.last=o.last; return r;
+};
+const merge = (a,b) => { const r=clean(a); for(const k in b.best) r.best[k]=Math.max(r.best[k]||0,b.best[k]); for(const k in b.mock) r.mock[k]=Math.max(r.mock[k]||0,b.mock[k]); r.bonus=Math.max(r.bonus,b.bonus);
+  if(b.ts>r.ts){r.name=b.name;r.level=b.level;r.ts=b.ts;r.spent=b.spent;r.owned=b.owned.slice();r.skin=b.skin;r.av=b.av;r.freeze=b.freeze}
+  if(b.last>r.last){r.last=b.last;r.streak=b.streak}else if(b.last===r.last)r.streak=Math.max(r.streak,b.streak); return r; };
+const ACC="sozboshi-acc";
+const akey=n=>String(n).trim().toLowerCase().slice(0,30);
+const hexs=b=>Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,"0")).join("");
+const rnd=n=>hexs(crypto.getRandomValues(new Uint8Array(n)));
+async function hashPw(pw,salt){
+  const km=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveBits"]);
+  return hexs(await crypto.subtle.deriveBits({name:"PBKDF2",hash:"SHA-256",salt:Uint8Array.from(salt.match(/../g),h=>parseInt(h,16)),iterations:150000},km,256));
+}
+const mkUser=r=>({k:String(r.k),name:String(r.name).trim().slice(0,30),id:String(r.id||""),legacy:!!r.legacy,salt:String(r.salt||""),hash:String(r.hash||""),pts:Number(r.pts)||0});
+let A={cur:"",users:[],gone:[]};
+try{const o=JSON.parse(localStorage.getItem(ACC)); if(o&&Array.isArray(o.users)){A.cur=String(o.cur||"");A.users=o.users.filter(u=>u&&u.k&&u.name).map(mkUser);A.gone=Array.isArray(o.gone)?o.gone.map(String).slice(-50):[]}}catch(_){}
+function saveAcc(){ try{localStorage.setItem(ACC,JSON.stringify(A))}catch(_){} }
+const accOf=()=>A.users.find(u=>u.k===A.cur);
+const tid=u=>u.legacy?"L:"+u.k:u.id;
+const pk=u=>u.legacy?KEY:KEY+"-"+u.id;
+const dbName=u=>u.legacy?"progress":"p-"+u.id;
+const readLocal=u=>{try{return clean(JSON.parse(localStorage.getItem(pk(u))))}catch(_){return clean(null)}};
+const hasOld=()=>{try{const o=clean(JSON.parse(localStorage.getItem(KEY)));return Object.keys(o.best).length>0||o.bonus>0}catch(_){return false}};
+let P = clean(null);
+try{
+  const u=accOf();
+  if(u) P=readLocal(u);
+  else if(!A.users.length){const old=clean(JSON.parse(localStorage.getItem(KEY)));
+    if(old.name){const n=mkUser({k:akey(old.name),name:old.name,legacy:true});A.users.push(n);A.cur=n.k;saveAcc();P=old}}
+}catch(_){}
+if(accOf()) P.name=accOf().name; else P.name="";
+let ref=null, writing=false, dirty=false, syncNote="Hisob va natija shu qurilmada saqlanadi.";
+let booting=!!(window.claude&&window.claude.use)&&!P.name;
+const earned = () => Object.values(P.best).reduce((a,b)=>a+b,0)+P.bonus;
+const xp = () => Math.max(0,earned()-P.spent);
+const liveStreak = () => (P.last===day()||P.last===day(-1)||(P.last===day(-2)&&P.freeze>0)) ? P.streak : 0;
+const passed = i => (P.best[i]||0)>=70;
+function stats(){ setNum($("#streak"),liveStreak()); setNum($("#xp"),xp()); const me=$("#me"); me.textContent=(Array.from(P.name)[0]||"?").toUpperCase();
+  const de=document.documentElement; P.skin?de.setAttribute("data-skin",P.skin):de.removeAttribute("data-skin"); P.av?me.setAttribute("data-av",P.av):me.removeAttribute("data-av"); }
+function store(){ const u=accOf(); if(!u) return; try{localStorage.setItem(pk(u),JSON.stringify(P))}catch(_){} }
+async function push(){
+  if(!ref){return} dirty=true; if(writing) return; writing=true;
+  while(dirty){ dirty=false; try{ await ref.set(P) }catch(_){ ref=null; syncNote="Hisob va natija shu qurilmada saqlanadi."; break } }
+  writing=false;
+}
+function practiced(){ if(P.last!==day()){ if(P.last===day(-1)) P.streak++; else if(P.last===day(-2)&&P.freeze>0){ P.freeze--; P.streak++; P.ts=Date.now(); } else P.streak=1; P.last=day(); } store(); stats(); push(); }
+function endBoot(){ if(booting){booting=false;route()} }
+setTimeout(endBoot,4000);
+let DB=null, UID="";
+const ownDoc=n=>DB.doc("data/users/"+UID+"/"+n);
+async function pushAcc(){ if(!DB) return; try{ await ownDoc("accounts").set({users:A.users.map(u=>({...u})),gone:A.gone.slice(-50),ts:Date.now()}) }catch(_){} }
+function mergeAcc(d){
+  if(!d||!Array.isArray(d.users)) return false; let ch=false;
+  const gone=new Set([...A.gone,...(Array.isArray(d.gone)?d.gone.map(String):[])]);
+  if(gone.size!==A.gone.length){A.gone=[...gone].slice(-50);ch=true}
+  for(const r of d.users){
+    if(!r||!r.k||!r.name) continue; const ru=mkUser(r); if(gone.has(tid(ru))) continue;
+    const l=A.users.find(u=>u.k===ru.k);
+    if(!l){A.users.push(ru);ch=true}
+    else if(l.id===ru.id&&ru.pts>l.pts){l.salt=ru.salt;l.hash=ru.hash;l.pts=ru.pts;ch=true}
+  }
+  const n=A.users.length; A.users=A.users.filter(u=>!gone.has(tid(u))); if(A.users.length!==n) ch=true;
+  return ch;
+}
+async function attach(u){
+  let base=P.name===u.name?P:readLocal(u);
+  const r=ownDoc(dbName(u)), snap=await r.get();
+  if(snap.exists) base=merge(base,clean(snap.data()));
+  base.name=u.name; P=base; store();
+  ref=r; syncNote="Hisob va natija Claude hisobingizga bogʻlab saqlanadi."; stats();
+  if(snap.exists ? JSON.stringify(clean(snap.data()))!==JSON.stringify(P) : (earned()>0||P.level)) push();
+}
+async function enter(u){
+  A.cur=u.k; saveAcc(); ref=null; dirty=false; P=readLocal(u); P.name=u.name;
+  if(DB){ try{ await attach(u) }catch(_){ ref=null } }
+  store(); stats();
+}
+function logout(){ A.cur=""; saveAcc(); ref=null; dirty=false; P=clean(null); syncNote="Hisob va natija shu qurilmada saqlanadi."; stats(); go("kirish"); }
+(async()=>{
+  try{
+    if(!window.claude||!window.claude.use) return;
+    const [db,user]=await Promise.all([window.claude.use("db"),window.claude.use("user")]);
+    if(!db||!user) return; const id=await user.id(); if(!id) return;
+    if(await user.can("data.write")===false) return;
+    DB=db; UID=id;
+    const before=P.name+"|"+P.level+"|"+A.cur;
+    let ch=false; const as=await ownDoc("accounts").get();
+    if(as.exists) ch=mergeAcc(as.data());
+    const ls=await ownDoc("progress").get();
+    if(ls.exists){ const d=clean(ls.data()), k=akey(d.name);
+      if(d.name&&!A.gone.includes("L:"+k)&&!A.users.some(u=>u.legacy||u.k===k)){ A.users.push(mkUser({k,name:d.name,legacy:true})); ch=true; if(!A.cur) A.cur=k; } }
+    if(A.cur&&!accOf()){ A.cur=""; P=clean(null); ch=true; }
+    if(ch||(!as.exists&&A.users.length)){ saveAcc(); pushAcc(); }
+    const u=accOf(); if(u) await attach(u);
+    stats();
+    if(!booting && (before!==P.name+"|"+P.level+"|"+A.cur || (P.level&&["","darslar"].includes(location.hash.slice(1))))) route();
+  }catch(_){}
+  finally{ endBoot(); }
+})();
+function saveProfile(){ P.ts=Date.now(); store(); stats(); push(); }
+async function wipe(){
+  const u=accOf(); if(!u) return false; const r=ref; ref=null; dirty=false;
+  while(writing) await new Promise(f=>setTimeout(f,50));
+  if(DB){ try{ await ownDoc(dbName(u)).delete() }catch(_){ ref=r; return false } }
+  try{localStorage.removeItem(pk(u));Object.keys(localStorage).filter(k=>k.startsWith(KEY+"-draft-")).forEach(k=>localStorage.removeItem(k))}catch(_){}
+  A.users=A.users.filter(x=>x!==u); if(!A.gone.includes(tid(u))) A.gone.push(tid(u)); A.cur=""; saveAcc(); await pushAcc();
+  P=clean(null); stats(); return true;
+}
+function go(h){ if(location.hash==="#"+h){route();scrollTo(0,0)} else location.hash=h; }
+
+/* ---------- sahifalar ---------- */
+const view=$("#view");
+const REV=".path li,.word,.level,.item,.panel,.sec,.figures>div,.opt,.hero>div,.hero>form,.tabs,.filters,.deckbar";
+const io = ("IntersectionObserver" in window) ? new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("shown");io.unobserve(e.target)}}),{threshold:.1,rootMargin:"0px 0px -5% 0px"}) : null;
+function post(){
+  view.querySelectorAll("[data-count]:not([data-d])").forEach(el=>{el.dataset.d=1;const to=+el.dataset.count; if(!REDUCED) tween(el,0,to,1000); else el.textContent=to});
+  view.querySelectorAll(".bar i[data-w]:not([data-d])").forEach(i=>{i.dataset.d=1;const w=Math.max(0,Math.min(100,+i.dataset.w||0));
+    if(REDUCED||!("grow" in i.dataset)){i.style.width=w+"%";return}
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{i.style.width=w+"%"}))});
+  view.querySelectorAll(REV).forEach(el=>{
+    if(el.classList.contains("rv")) return; el.classList.add("rv");
+    if(REDUCED||!io){el.classList.add("shown");return}
+    el.style.setProperty("--i",Math.min([...el.parentNode.children].indexOf(el),8));
+    if(el.getBoundingClientRect().top<innerHeight*.95) el.classList.add("shown"); else io.observe(el);
+  });
+}
+new MutationObserver(post).observe(view,{childList:true,subtree:true});
+const SEC={listening:["Listening","10 savol · 10 daqiqa"],reading:["Reading","10 savol · 20 daqiqa"],writing:["Writing","2 topshiriq · 60 daqiqa"],speaking:["Speaking","3 qism · savollar va taymer"]};
+let tick=null, voices=[];
+function stopTimer(){ clearInterval(tick); tick=null; }
+function countdown(sec,el,done){
+  stopTimer(); const end=Date.now()+sec*1000;
+  const draw=()=>{const s=Math.max(0,Math.round((end-Date.now())/1000)); const c=el.closest(".clock"); if(c) c.classList.toggle("low",s>0&&s<=60); el.textContent=Math.floor(s/60)+":"+String(s%60).padStart(2,"0"); if(!s){stopTimer();if(done)done()}};
+  draw(); tick=setInterval(draw,250);
+}
+const norm=s=>String(s).toLowerCase().trim().replace(/[.,!?£]/g,"").replace(/\s+/g," ");
+const isRight=(q,v)=>q.t==="mc"?v===q.a:q.a.some(a=>norm(a)===norm(v||""));
+const band=n=>["3.0 dan past","3.0 dan past","3.5","4.0","5.0","5.5","6.0","6.5","7.0","8.0","9.0"][n];
+function mockList(){
+  view.innerHTML='<div class="sec"><h2>Mock IELTS</h2><p>Uchta mini mock. Savollar mashq uchun yozilgan, rasmiy IELTS testi emas va haqiqiy imtihondan qisqaroq. B1 va undan yuqori darajalarga (C1 ham) mos.</p></div><ol class="path">'
+  +MOCKS.map((m,i)=>{const l=P.mock[i+"l"],r=P.mock[i+"r"];return '<li><a href="#mock-'+(i+1)+'"><span class="num">'+(i+1)+'</span><span style="min-width:0"><span class="lv">Listening · Reading · Writing · Speaking</span><h3>'+m.name+'</h3><span class="meta">'+esc(m.topic)+(l!==undefined?" · Listening "+l+"/10":"")+(r!==undefined?" · Reading "+r+"/10":"")+'</span></span></a></li>'}).join("")+'</ol>';
+}
+function mockHome(i){
+  const m=MOCKS[i];
+  view.innerHTML='<a class="back" href="#mock">← Barcha mocklar</a><div class="sec"><h2>'+m.name+'</h2><p>'+esc(m.topic)+'. Boʻlimlarni imtihondagi tartibda ishlash tavsiya etiladi.</p></div><ol class="path">'
+  +Object.keys(SEC).map((k,n)=>{const v=k==="listening"?P.mock[i+"l"]:k==="reading"?P.mock[i+"r"]:undefined;return '<li class="'+(v!==undefined?"done":"")+'"><a href="#mock-'+(i+1)+'-'+k+'"><span class="num">'+(n+1)+'</span><span style="min-width:0"><h3>'+SEC[k][0]+'</h3><span class="meta">'+SEC[k][1]+(v!==undefined?" · eng yaxshi natija "+v+"/10":"")+'</span></span></a></li>'}).join("")+'</ol>';
+}
+const mockHead=(i,k)=>'<a class="back" href="#mock-'+(i+1)+'">← '+MOCKS[i].name+'</a><div class="sec"><h2>'+SEC[k][0]+'</h2></div>';
+function play(lines,status){
+  speechSynthesis.cancel(); voices=lines.map(([who,text])=>{const u=new SpeechSynthesisUtterance(text);u.lang="en-GB";u.rate=.85;u.pitch=who?1.25:.85;return u});
+  voices[voices.length-1].onend=()=>{status.textContent="Yozuv tugadi."};
+  status.textContent="Yozuv eshittirilmoqda…"; voices.forEach(u=>speechSynthesis.speak(u));
+}
+const script=lines=>lines.map(([w,t])=>'<p><b>'+(w?"B":"A")+':</b> <span lang="en">'+esc(t)+'</span></p>').join("");
+function mockTest(i,k){
+  const m=MOCKS[i], listen=k==="listening", d=listen?m.listen:m.read;
+  view.innerHTML=mockHead(i,k)+'<div class="panel"><h3 lang="en">'+esc(d.title)+'</h3><p>'+(listen?"Avval savollarni koʻrib chiqing, keyin yozuvni eshiting. Haqiqiy imtihonda yozuv bir marta eshittiriladi. Ovoz qurilmangizning ingliz tili ovozida oʻqiladi.":"Matnni oʻqib, 10 ta savolga javob bering. True: matnga mos. False: matnga zid. Not Given: matnda aytilmagan.")+'</p><p class="small muted">Vaqt tugasa, javoblar oʻzi topshiriladi.</p><div><button type="button" class="btn main" id="start">Testni boshlash</button></div></div>';
+  $("#start").onclick=()=>run();
+  function run(){
+    view.innerHTML=mockHead(i,k)+'<div class="clock">Qolgan vaqt <strong id="time"></strong></div>'
+    +(listen?'<div class="panel gapb">'+(canSpeak?'<div class="row"><button type="button" class="btn pop" id="play">Yozuvni eshitish</button><button type="button" class="btn" id="halt">Toʻxtatish</button></div><p class="small muted" id="astat" role="status"></p>':'<p>Bu qurilmada ovoz ishlamaydi.</p>')+'<button type="button" class="link" id="showtx">Ovoz chiqmasa, matnni koʻrsatish</button><div id="tx" lang="en" hidden>'+script(d.lines)+'</div></div>'
+      :'<article class="panel gapb passage" lang="en"><h3>'+esc(d.title)+'</h3>'+d.paras.map(p=>'<p>'+esc(p)+'</p>').join("")+'</article>')
+    +'<form id="test" novalidate>'+d.qs.map((q,n)=>q.t==="mc"?'<fieldset class="item" id="it'+n+'"><legend>'+(n+1)+'. <span lang="en">'+esc(q.q)+'</span></legend>'+q.o.map((o,j)=>'<label class="choice"><input type="radio" name="q'+n+'" value="'+j+'"><span lang="en">'+esc(o)+'</span></label>').join("")+'<p class="key"></p></fieldset>'
+      :'<div class="item" id="it'+n+'"><label class="field" for="q'+n+'"><span>'+(n+1)+'. <span lang="en">'+esc(q.q)+'</span></span><input id="q'+n+'" name="q'+n+'" maxlength="40" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Javobingiz"></label><p class="key"></p></div>').join("")
+    +'<p class="err" id="warn" role="alert"></p><button type="submit" class="btn main">Javoblarni topshirish</button></form><div id="result" role="status"></div>';
+    if(listen){ if(canSpeak){$("#play").onclick=()=>play(d.lines,$("#astat"));$("#halt").onclick=()=>{speechSynthesis.cancel();$("#astat").textContent="Toʻxtatildi."}} $("#showtx").onclick=()=>{$("#tx").hidden=false}; }
+    const answers=()=>d.qs.map((q,n)=>{if(q.t==="gap")return $("#q"+n).value.trim();const c=document.querySelector('input[name="q'+n+'"]:checked');return c?+c.value:""});
+    let sure=false;
+    $("#test").onsubmit=e=>{e.preventDefault();const blank=answers().filter(v=>v==="").length;
+      if(blank&&!sure){sure=true;$("#warn").textContent=blank+" ta savol javobsiz. Shunday topshirish uchun tugmani yana bir bosing.";return}
+      finish()};
+    countdown(listen?600:1200,$("#time"),finish);
+    scrollTo(0,0);
+    function finish(){
+      stopTimer(); if(canSpeak) speechSynthesis.cancel();
+      const a=answers(); let good=0;
+      d.qs.forEach((q,n)=>{const ok=isRight(q,a[n]); if(ok)good++; const it=$("#it"+n); it.classList.add(ok?"ok":"no");
+        it.querySelector(".key").textContent=(ok?"✓ Toʻgʻri":"✗ Notoʻgʻri. Toʻgʻri javob: "+(q.t==="mc"?q.o[q.a]:q.a[0]));
+        it.querySelectorAll("input").forEach(x=>x.disabled=true)});
+      $("#test button[type=submit]").hidden=true; $("#warn").textContent=""; $(".clock").hidden=true;
+      const key=i+(listen?"l":"r"); P.mock[key]=Math.max(P.mock[key]||0,good); practiced();
+      $("#result").innerHTML='<div class="panel"><div class="score"><span data-count="'+good+'">'+good+'</span>/10</div><h3>Taxminiy band: '+band(good)+'</h3><p class="small muted">10 savollik mini testdan chiqarilgan juda taxminiy baho. Haqiqiy imtihonda 40 ta savol boʻladi.</p>'+(listen?'<details><summary>Yozuv matni</summary>'+script(d.lines)+'</details>':"")+'<div class="row"><button type="button" class="btn" id="again">Qayta ishlash</button><a class="btn main" href="#mock-'+(i+1)+'">Boshqa boʻlimlar</a></div></div>';
+      $("#again").onclick=()=>{mockTest(i,k);scrollTo(0,0)};
+      $("#result").scrollIntoView({block:"start"});
+    }
+  }
+}
+const draftKey=(i,t)=>KEY+"-draft-"+i+"-"+t;
+function mockWrite(i){
+  const w=MOCKS[i].write;
+  const task=(t,min,mins,body,plan)=>'<section class="panel gapb"><h3>Writing Task '+t+'</h3><p class="small muted">Kamida '+min+' soʻz · tavsiya etilgan vaqt '+mins+' daqiqa</p>'+body+'<label class="field" for="w'+t+'">Javobingiz<textarea id="w'+t+'" rows="10" lang="en"></textarea></label><p class="small" id="c'+t+'"></p><details><summary>Tuzilma va tekshiruv roʻyxati</summary>'+plan+'</details></section>';
+  view.innerHTML=mockHead(i,"writing")+'<div class="clock">Vaqt <strong id="time">60:00</strong><button type="button" class="btn" id="go">Taymerni boshlash</button></div><p class="muted gapb">Qoralama faqat shu qurilmada saqlanadi. Writing avtomatik baholanmaydi: tekshiruv roʻyxatidan foydalaning yoki oʻqituvchiga koʻrsating.</p>'
+  +task(1,150,20,'<p lang="en">'+esc(w.t1)+'</p><div class="tbl" lang="en"><table><caption>'+esc(w.table.cap)+' (practice data)</caption><tr>'+w.table.head.map(h=>'<th>'+esc(h)+'</th>').join("")+'</tr>'+w.table.rows.map(r=>'<tr>'+r.map(c=>'<td>'+esc(c)+'</td>').join("")+'</tr>').join("")+'</table></div>',
+    '<ul><li>1-xatboshi: savolni oʻz soʻzlaringiz bilan qayta yozing.</li><li>2-xatboshi: eng muhim umumiy tendensiya (overall).</li><li>3–4-xatboshi: raqamlar bilan solishtirish.</li><li lang="en">rose, fell, remained stable, whereas, compared with</li><li>Shaxsiy fikr yozmang.</li></ul>')
+  +task(2,250,40,'<p lang="en">'+esc(w.t2)+'</p>',
+    '<ul><li>Kirish: mavzuni qayta ifodalang va pozitsiyangizni ayting.</li><li>Ikkita asosiy xatboshi: har birida bitta fikr, sabab va misol.</li><li>Xulosa: fikringizni qisqa takrorlang.</li><li lang="en">In my view, On the one hand, However, For example, In conclusion</li><li>Zamonlar, artikllar va imloni qayta tekshiring.</li></ul>');
+  [1,2].forEach(t=>{const box=$("#w"+t),min=t===1?150:250;try{box.value=localStorage.getItem(draftKey(i,t))||""}catch(_){}
+    const count=()=>{const n=(box.value.match(/\S+/g)||[]).length;$("#c"+t).textContent=n+" soʻz"+(n>=min?" · talab bajarildi":" · yana "+(min-n)+" ta kerak")};
+    box.oninput=()=>{count();try{localStorage.setItem(draftKey(i,t),box.value)}catch(_){}};count()});
+  $("#go").onclick=e=>{e.currentTarget.textContent="Qayta boshlash";countdown(3600,$("#time"),()=>{$("#time").textContent="Vaqt tugadi"})};
+}
+function mockSpeak(i){
+  const s=MOCKS[i].speak;
+  const list=a=>'<ul class="qlist" lang="en">'+a.map(q=>'<li><span>'+esc(q)+'</span>'+sayBtn(q)+'</li>').join("")+'</ul>';
+  view.innerHTML=mockHead(i,"speaking")+'<div class="clock">Taymer <strong id="time">0:00</strong><span id="phase" role="status"></span></div><p class="muted gapb">Javoblarni ovoz chiqarib ayting. Telefoningiz diktofoniga yozib, keyin qayta eshitsangiz foydali boʻladi.</p>'
+  +'<section class="panel gapb"><h3>Part 1 · Intervyu (4–5 daqiqa)</h3>'+list(s.p1)+'<div><button type="button" class="btn" data-t="300" data-n="Part 1">5 daqiqani boshlash</button></div></section>'
+  +'<section class="panel gapb"><h3>Part 2 · Cue card</h3><div class="tip" lang="en"><b>'+esc(s.cue)+'</b><p>You should say:</p><ul>'+s.points.map(p=>'<li>'+esc(p)+'</li>').join("")+'</ul></div><div class="row"><button type="button" class="btn" data-t="60" data-n="Tayyorlanish">1 daqiqa tayyorlanish</button><button type="button" class="btn pop" data-t="120" data-n="Gapirish">2 daqiqa gapirish</button></div></section>'
+  +'<section class="panel gapb"><h3>Part 3 · Muhokama (4–5 daqiqa)</h3>'+list(s.p3)+'<div><button type="button" class="btn" data-t="300" data-n="Part 3">5 daqiqani boshlash</button></div></section>'
+  +'<section class="panel"><h3>Oʻzingizni tekshiring</h3><ul><li>Uzoq toʻxtalishlarsiz gapirdimmi?</li><li>Har bir javobga sabab yoki misol qoʻshdimmi?</li><li>Bir xil soʻzlarni takrorlayverdimmi?</li><li>Zamonlarni toʻgʻri ishlatdimmi?</li></ul></section>';
+  view.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{$("#phase").textContent=b.dataset.n;countdown(+b.dataset.t,$("#time"),()=>{$("#phase").textContent=b.dataset.n+": vaqt tugadi"})});
+}
+
+const figs=a=>'<div class="figures">'+a.map(f=>'<div><strong data-count="'+f[0]+'">'+f[0]+'</strong><span>'+f[1]+'</span></div>').join("")+'</div>';
+function schoolInfo(){
+  return '<div class="school">'
+  +'<section aria-labelledby="kt"><div class="sec"><h2 id="kt">Kurs yoʻnalishlari</h2><p>Hammasi bitta joyda: daraja boʻyicha darslar, IELTS uchun mashq va soʻzlarni takrorlash.</p></div><div class="courses">'
+  +'<article class="course"><div class="lv">Umumiy ingliz tili</div><h3>A1 dan C1 gacha</h3><div class="chips">'+LEVELS.map(v=>'<b>'+v[0]+'</b>').join("")+'</div><p>Har bir darajada '+ofLevel("A1").length+' ta mavzu: soʻzlar, grammatika va test.</p></article>'
+  +'<article class="course"><div class="lv">IELTS tayyorgarlik</div><h3>Mock IELTS</h3><p>'+MOCKS.length+' ta mini mock: Listening, Reading, Writing va Speaking boʻlimlari, vaqt hisobi bilan.</p></article>'
+  +'<article class="course"><div class="lv">Lugʻat</div><h3>Soʻzlarni takrorlash</h3><p>'+ALL.length+' ta soʻz, talaffuzni eshitish va xatolar ustida ishlash.</p></article>'
+  +'</div></section>'
+  +'<section aria-labelledby="qt"><div class="sec"><h2 id="qt">Qanday oʻrganasiz</h2></div><ol class="steps">'
+  +'<li class="step"><span class="n">1</span><h3>Hisob oching</h3><p>Faqat ismingiz kerak, parolsiz.</p></li>'
+  +'<li class="step"><span class="n">2</span><h3>Darajangizni aniqlang</h3><p>Oʻzingiz tanlang yoki 15 savolli testdan oʻting.</p></li>'
+  +'<li class="step"><span class="n">3</span><h3>Har kuni mashq qiling</h3><p>Darsni 70% bilan tugatib, keyingisiga oʻting.</p></li></ol></section>'
+  +'</div>';
+}
+let fails=0, lockUntil=0;
+function auth(mode){
+  mode=mode||(location.hash==="#kirish"?"login":location.hash==="#royxat"?"signup":(A.users.length?"login":"signup"));
+  view.innerHTML='<section class="hero"><div class="aura" aria-hidden="true"><i></i><i></i></div><div style="min-width:0"><div class="lv">Soʻzbogʻ · soʻz ekasiz, til gullaydi</div><h1>Ingliz tilini har kuni <mark>10 daqiqada</mark> oʻrganing</h1><p>Hisob oching yoki hisobingizga kiring, darajangizni tanlang va shu darajaga mos mavzulardan boshlang.</p>'+figs([[L.length,"ta dars"],[LEVELS.length,"ta daraja (A1–C1)"],[MOCKS.length,"ta Mock IELTS"]])+'</div><div class="panel" id="authbox"></div></section>'+schoolInfo();
+  paint(mode);
+  function paint(m){
+    const su=m==="signup";
+    $("#authbox").innerHTML='<div class="tabs two" role="tablist"><button type="button" role="tab" data-m="signup" aria-selected="'+su+'">Roʻyxatdan oʻtish</button><button type="button" role="tab" data-m="login" aria-selected="'+!su+'">Kirish</button></div>'
+    +(su
+      ?'<form id="reg" class="authf" novalidate><h2>Hisob ochish</h2><label class="field" for="uname">Ismingiz<input id="uname" maxlength="30" autocomplete="username" placeholder="Masalan: Aziza"></label><label class="field" for="upass">Parol<input id="upass" type="password" autocomplete="new-password" placeholder="Kamida 6 ta belgi"></label><label class="field" for="upass2">Parolni takrorlang<input id="upass2" type="password" autocomplete="new-password"></label><p class="err" id="err" role="alert"></p><button type="submit" class="btn main">Roʻyxatdan oʻtish</button><p class="small muted">Parol faqat shifrlangan (hash) koʻrinishda saqlanadi. Bu oddiy himoya: boshqa odam shu qurilmada hisobingizga tasodifan kirib qolmasligi uchun. '+syncNote+'</p></form>'
+      :'<form id="login" class="authf" novalidate><h2>Hisobga kirish</h2><label class="field" for="uname">Ismingiz<input id="uname" maxlength="30" autocomplete="username" placeholder="Roʻyxatdan oʻtgandagi ism"></label><label class="field" for="upass">Parol<input id="upass" type="password" autocomplete="current-password"></label><p class="err" id="err" role="alert"></p><button type="submit" class="btn main">Kirish</button>'
+        +(A.users.length?'<div class="small muted">Bu qurilmadagi hisoblar:</div><div class="chips">'+A.users.map(u=>'<button type="button" class="chip" data-u="'+esc(u.name)+'">'+esc(u.name)+'</button>').join("")+'</div>':'<p class="small muted">Hali hisob yoʻq. «Roʻyxatdan oʻtish» boʻlimidan boshlang.</p>')+'</form>');
+    $("#authbox").querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>paint(b.dataset.m));
+    $("#authbox").querySelectorAll("[data-u]").forEach(b=>b.onclick=()=>{$("#uname").value=b.dataset.u;$("#upass").focus()});
+    const err=$("#err");
+    if(su) $("#reg").onsubmit=async e=>{
+      e.preventDefault(); const name=$("#uname").value.trim(), pw=$("#upass").value, pw2=$("#upass2").value, k=akey(name);
+      if(name.length<2){err.textContent="Ismingizni kamida 2 ta harf bilan yozing.";$("#uname").focus();return}
+      if(pw.length<6){err.textContent="Parol kamida 6 ta belgidan iborat boʻlsin.";$("#upass").focus();return}
+      if(pw!==pw2){err.textContent="Parollar bir xil emas.";$("#upass2").focus();return}
+      if(A.users.some(u=>u.k===k)){err.textContent="Bu ism band. Boshqa ism tanlang yoki «Kirish» boʻlimiga oʻting.";$("#uname").focus();return}
+      const btn=$("#reg button[type=submit]"); btn.disabled=true; err.textContent="";
+      try{
+        if(!(window.crypto&&crypto.subtle)) throw 0;
+        const salt=rnd(16), hash=await hashPw(pw,salt), adopt=!A.users.some(u=>u.legacy)&&hasOld();
+        const u=mkUser({k,name,id:adopt?"":rnd(6),legacy:adopt,salt,hash,pts:Date.now()});
+        A.users.push(u); A.gone=A.gone.filter(x=>x!==tid(u)); saveAcc(); pushAcc();
+        await enter(u); saveProfile(); go("darslar");
+      }catch(_){ err.textContent="Brauzer parolni himoyalay olmadi. Boshqa brauzerda urinib koʻring."; btn.disabled=false; }
+    };
+    else $("#login").onsubmit=async e=>{
+      e.preventDefault(); const now=Date.now();
+      if(now<lockUntil){err.textContent="Juda koʻp xato urinish. "+Math.ceil((lockUntil-now)/1000)+" soniyadan keyin qayta urinib koʻring.";return}
+      const name=$("#uname").value.trim(), pw=$("#upass").value, u=A.users.find(x=>x.k===akey(name));
+      if(name.length<2){err.textContent="Ismingizni yozing.";$("#uname").focus();return}
+      if(!pw&&(!u||u.hash)){err.textContent="Parolni kiriting.";$("#upass").focus();return}
+      let ok=false;
+      if(u){ if(!u.hash) ok=pw===""; else { try{ ok=(await hashPw(pw,u.salt))===u.hash }catch(_){} } }
+      if(!ok){ if(++fails>=5){fails=0;lockUntil=Date.now()+30000} err.textContent="Ism yoki parol notoʻgʻri."; return }
+      fails=0; const btn=$("#login button[type=submit]"); btn.disabled=true;
+      await enter(u); go("darslar");
+    };
+  }
+}
+const PLACE=[["A1", "She ___ a teacher.", ["am", "is", "are"], 1], ["A1", "There ___ two books on the table.", ["is", "are", "am"], 1], ["A1", "I ___ breakfast at seven every day.", ["have", "has", "having"], 0], ["A2", "We ___ to the cinema yesterday.", ["go", "went", "gone"], 1], ["A2", "This bag is ___ than that one.", ["cheap", "cheaper", "cheapest"], 1], ["A2", "Look! The children ___ in the garden.", ["play", "plays", "are playing"], 2], ["B1", "I ___ never been to Japan.", ["have", "did", "am"], 0], ["B1", "If it rains tomorrow, we ___ at home.", ["stay", "will stay", "stayed"], 1], ["B1", "You ___ wear a seat belt. It is the law.", ["must", "can", "might"], 0], ["B2", "If I ___ more money, I would buy a bigger flat.", ["have", "had", "would have"], 1], ["B2", "The bridge ___ in 1998.", ["built", "was built", "has built"], 1], ["B2", "By the time we arrived, the film ___.", ["already started", "had already started", "has already started"], 1], ["C1", "Not only ___ late, but he also forgot the documents.", ["he was", "was he", "did he"], 1], ["C1", "I wish I ___ harder when I was at school.", ["studied", "had studied", "would study"], 1], ["C1", "The company is said ___ a loss last year.", ["to make", "to have made", "making"], 1]];
+function placement(){
+  let n=0; const got={};
+  function step(){
+    if(n===PLACE.length) return done();
+    const q=PLACE[n];
+    view.innerHTML='<a class="back" href="#daraja">← Darajalar</a><div class="panel"><div class="bar"><i data-w="'+(n/PLACE.length*100)+'"></i></div><div class="small muted">'+(n+1)+' / '+PLACE.length+'</div><div class="q" id="qt" tabindex="-1" lang="en">'+esc(q[1])+'</div><div class="opts">'+q[2].map((o,j)=>'<button type="button" class="opt" data-o="'+j+'" lang="en">'+esc(o)+'</button>').join("")+'</div><button type="button" class="link" id="skip">Bilmayman, keyingisi</button></div>';
+    const next=ok=>{ if(ok) got[q[0]]=(got[q[0]]||0)+1; n++; step(); scrollTo(0,0); const t=$("#qt"); if(t) t.focus({preventScroll:true}); };
+    view.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>next(+b.dataset.o===q[3]));
+    $("#skip").onclick=()=>next(false);
+  }
+  function done(){
+    let rec=LEVELS[0][0];
+    for(const v of LEVELS){ if((got[v[0]]||0)>=2) rec=v[0]; else break; }
+    view.innerHTML='<a class="back" href="#daraja">← Darajalar</a><div class="panel"><div class="lv">Test natijasi</div><div class="score">'+rec+'</div><h3>Tavsiya etilgan daraja: '+rec+' · '+levelName(rec)+'</h3><p class="muted">Har bir darajada 3 ta savoldan kamida 2 tasiga toʻgʻri javob bergan boʻlsangiz, daraja oshadi. Bu qisqa test, aniq imtihon emas. Qiyin boʻlsa, pastroq darajadan boshlashingiz mumkin.</p><div class="tbl"><table>'+LEVELS.map(v=>'<tr><td>'+v[0]+'</td><td>'+(got[v[0]]||0)+' / 3</td></tr>').join("")+'</table></div><div class="row"><button type="button" class="btn main" id="use">'+rec+' darajasidan boshlash</button><button type="button" class="btn" id="again">Qayta topshirish</button></div><a class="link" href="#daraja">Darajani oʻzim tanlayman</a></div>';
+    $("#use").onclick=()=>{P.level=rec;saveProfile();go("darslar")};
+    $("#again").onclick=placement;
+    window.__placed=rec;
+  }
+  step();
+}
+function levels(){
+  view.innerHTML=(P.level?'<a class="back" href="#darslar">← Darslarga qaytish</a>':'<div class="lv">2-qadam · jami 2 ta</div>')
+  +'<div class="sec"><h2>'+esc(P.name)+', darajangizni tanlang</h2><p>Har bir darajada oʻtiladigan mavzular quyida koʻrsatilgan. Darajani istalgan payt almashtirsangiz boʻladi, natijalar saqlanib qoladi.</p></div><div class="panel gapb"><h3>Darajangizni bilmaysizmi?</h3><p class="muted">15 ta qisqa savol, taxminan 5 daqiqa. Test sizga mos darajani tavsiya qiladi.</p><div><a class="btn pop" href="#daraja-testi">Daraja aniqlash testi</a></div></div><div class="levels">'
+  +LEVELS.map(v=>{const ids=ofLevel(v[0]),cur=P.level===v[0];return '<article class="level'+(cur?" cur":"")+'"><div class="lhead"><span class="code">'+v[0]+'</span><div style="min-width:0"><h3>'+v[1]+'</h3><p class="small muted">'+v[2]+'</p></div></div><ol>'+ids.map(i=>'<li><b>'+esc(L[i].t)+'</b><span>'+esc(L[i].g.h)+'</span></li>').join("")+'</ol><button type="button" class="btn'+(cur?" main":"")+'" data-lv="'+v[0]+'">'+(cur?"Tanlangan: davom etish":v[0]+" darajasini tanlash")+'</button></article>'}).join("")+'</div>';
+  view.querySelectorAll("[data-lv]").forEach(b=>b.onclick=()=>{P.level=b.dataset.lv;saveProfile();go("darslar")});
+}
+function profile(){
+  const u=accOf();
+  view.innerHTML='<div class="sec"><h2>Profil</h2><p>'+syncNote+'</p></div><div style="display:grid;gap:22px">'
+  +'<div class="panel" id="pf"><h3>Hisob: '+esc(P.name)+'</h3><p class="muted">'+(u&&u.hash?"Parol oʻrnatilgan.":"Bu hisobda parol yoʻq. Parol qoʻyish tavsiya etiladi.")+'</p><div><button type="button" class="btn" id="out">Hisobdan chiqish</button></div></div>'
+  +'<form class="panel" id="pw" novalidate><h3>'+(u&&u.hash?"Parolni oʻzgartirish":"Parol oʻrnatish")+'</h3>'+(u&&u.hash?'<label class="field" for="p0">Hozirgi parol<input id="p0" type="password" autocomplete="current-password"></label>':"")+'<label class="field" for="p1">Yangi parol<input id="p1" type="password" autocomplete="new-password" placeholder="Kamida 6 ta belgi"></label><label class="field" for="p2">Yangi parolni takrorlang<input id="p2" type="password" autocomplete="new-password"></label><p class="err" id="perr" role="status"></p><div><button type="submit" class="btn main">Parolni saqlash</button></div></form>'
+  +'<div class="panel"><h3>Daraja: '+P.level+' · '+levelName(P.level)+'</h3><div class="tbl"><table>'+LEVELS.map(v=>'<tr><td>'+v[0]+'</td><td>'+ofLevel(v[0]).filter(passed).length+' / '+ofLevel(v[0]).length+' ta dars tugatildi</td></tr>').join("")+'</table></div><div><a class="btn" href="#daraja">Darajani almashtirish</a></div></div>'
+  +'<div class="panel"><h3>Hisobni oʻchirish</h3><p class="muted">Ism, parol, daraja va barcha natijalar oʻchadi.</p><div class="row" id="del"><button type="button" class="btn" id="ask">Hisobni oʻchirish</button></div><p class="err" id="derr" role="alert"></p></div></div>';
+  $("#out").onclick=logout;
+  $("#pw").onsubmit=async e=>{e.preventDefault(); const pe=$("#perr"), p1=$("#p1").value, p2=$("#p2").value; pe.style.color="";
+    const bad=m=>{pe.textContent=m;pe.classList.add("err")};
+    if(u.hash){ let ok=false; try{ ok=(await hashPw($("#p0").value,u.salt))===u.hash }catch(_){} if(!ok) return bad("Hozirgi parol notoʻgʻri.") }
+    if(p1.length<6) return bad("Yangi parol kamida 6 ta belgidan iborat boʻlsin.");
+    if(p1!==p2) return bad("Parollar bir xil emas.");
+    try{ u.salt=rnd(16); u.hash=await hashPw(p1,u.salt); u.pts=Date.now(); saveAcc(); pushAcc(); profile(); const ok2=$("#perr"); ok2.style.color="var(--good)"; ok2.textContent="Parol saqlandi."; }catch(_){ bad("Parolni saqlab boʻlmadi.") } };
+  $("#ask").onclick=()=>{$("#del").innerHTML=(u.hash?'<label class="field" for="dpass" style="flex:1 1 100%">Tasdiqlash uchun parolingiz<input id="dpass" type="password" autocomplete="current-password"></label>':"")+'<button type="button" class="btn pop" id="yesdel">Ha, butunlay oʻchirilsin</button><button type="button" class="btn" id="nodel">Bekor qilish</button>';
+    $("#nodel").onclick=profile;
+    $("#yesdel").onclick=async e=>{ const b=e.currentTarget; b.disabled=true;
+      if(u.hash){ let ok=false; try{ ok=(await hashPw($("#dpass").value,u.salt))===u.hash }catch(_){} if(!ok){ b.disabled=false; $("#derr").textContent="Parol notoʻgʻri."; return } }
+      if(await wipe()) go("darslar"); else {profile();$("#derr").textContent="Oʻchirib boʻlmadi. Birozdan keyin qayta urinib koʻring."}}};
+}
+function shop(msg){
+  const bal=xp();
+  const card=(kind,it)=>{
+    const id=it[0]?kind+":"+it[0]:"", has=!it[0]||P.owned.includes(id), on=(P[kind]||"")===it[0], price=it[3];
+    const btn=on?'<button type="button" class="btn" disabled aria-pressed="true">Qoʻllanmoqda</button>'
+      :has?'<button type="button" class="btn main" data-use="'+kind+':'+it[0]+'">Qoʻllash</button>'
+      :'<button type="button" class="btn pop" data-buy="'+id+'"'+(bal<price?' disabled':'')+'>Sotib olish · '+price+' ball</button>';
+    return '<article class="gcard'+(on?" on":"")+'"><span class="sw" style="background:'+it[4]+'" aria-hidden="true"></span><div style="min-width:0"><h3>'+esc(it[1])+'</h3><p class="small muted">'+esc(it[2])+(!has&&bal<price?' Yana '+(price-bal)+' ball kerak.':"")+'</p></div>'+btn+'</article>';
+  };
+  view.innerHTML='<div class="sec"><h2>Doʻkon</h2><p>Darslar va takrorlash uchun yigʻgan ballaringizni sarflang.</p></div>'
+  +'<div class="panel balance"><div class="lv">Hisobingizda</div><div class="score"><span data-count="'+bal+'">'+bal+'</span> <small>ball</small></div><p class="small muted">Ball dars testlaridagi eng yaxshi natijalar (foiz) va takrorlashdagi yutuqlar uchun hisoblanadi. Xarid bekor qilinmaydi.</p></div>'
+  +'<p id="shopmsg" class="shopmsg" role="status" tabindex="-1">'+esc(msg||"")+'</p>'
+  +'<section><div class="sec"><h2>Sayt mavzusi</h2><p>Sayt foni va tugmalar rangini butunlay oʻzgartiradi.</p></div><div class="goods">'+SHOP.skin.map(it=>card("skin",it)).join("")+'</div></section>'
+  +'<section><div class="sec"><h2>Avatar rangi</h2></div><div class="goods">'+SHOP.av.map(it=>card("av",it)).join("")+'</div></section>'
+  +'<section><div class="sec"><h2>Ketma-ket kunlar himoyasi</h2><p>Bir kun mashq qilmay qolsangiz, ketma-ket kunlar uzilmaydi. Bir vaqtda ko‘pi bilan '+SHOP.freezeMax+' ta saqlash mumkin.</p></div><div class="goods"><article class="gcard"><span class="sw" style="background:var(--pop)" aria-hidden="true"></span><div style="min-width:0"><h3>Himoya</h3><p class="small muted">Sizda hozir: <b id="fcount">'+P.freeze+'</b> ta.</p></div><button type="button" class="btn pop" id="fbuy"'+(bal<SHOP.freeze||P.freeze>=SHOP.freezeMax?' disabled':'')+'>'+(P.freeze>=SHOP.freezeMax?"Eng koʻp saqlangan":"Sotib olish · "+SHOP.freeze+" ball")+'</button></article></div></section>';
+  const done=m=>{shop(m);const t=$("#shopmsg");if(t)t.focus({preventScroll:true})};
+  const slot=k=>k==="skin"?"skin":"av";
+  view.querySelectorAll("[data-buy]").forEach(b=>b.onclick=()=>{
+    const [kind,name]=b.dataset.buy.split(":"), it=SHOP[kind].find(x=>x[0]===name);
+    if(!it||xp()<it[3]||P.owned.includes(b.dataset.buy)) return;
+    P.spent+=it[3]; P.owned.push(b.dataset.buy); P[slot(kind)]=name; saveProfile(); done("«"+it[1]+"» sotib olindi va qoʻllandi.");
+  });
+  view.querySelectorAll("[data-use]").forEach(b=>b.onclick=()=>{
+    const [kind,name]=b.dataset.use.split(":"), it=SHOP[kind].find(x=>x[0]===name);
+    if(!it||(name&&!P.owned.includes(b.dataset.use))) return; P[slot(kind)]=name; saveProfile(); done("«"+it[1]+"» qoʻllandi.");
+  });
+  $("#fbuy").onclick=()=>{ if(xp()<SHOP.freeze||P.freeze>=SHOP.freezeMax) return; P.spent+=SHOP.freeze; P.freeze++; saveProfile(); done("Himoya sotib olindi. Sizda "+P.freeze+" ta."); };
+}
+let lastQ="";
+function videos(){
+  view.innerHTML='<div class="sec"><h2>Foydali videolar</h2><p>Ingliz tilini oʻrganishda yordam beradigan YouTube kanallari. Havolalar yangi oynada ochiladi. YouTube videolarni sayt ichida koʻrsatishga ruxsat bermaydi, shuning uchun kanalning oʻzi ochiladi.</p></div>'
+  +'<div style="display:grid;gap:28px">'+LEVELS.map(v=>'<section aria-labelledby="vl'+v[0]+'"><div class="sec"><h2 id="vl'+v[0]+'">'+v[0]+' · '+v[1]+'</h2></div><div class="vlist">'+LVCH[v[0]].map(chLink).join("")+'</div></section>').join("")
+  +'<section aria-labelledby="vlI"><div class="sec"><h2 id="vlI">IELTS ga tayyorgarlik</h2><p>Mock IELTS bilan birga ishlating.</p></div><div class="vlist">'+["liz","e2","engvid"].map(chLink).join("")+'</div></section></div>';
+}
+const nrm=s=>String(s).toLowerCase().replace(/[ʻʼ’‘'`]/g,"");
+let IDX=null;
+function buildIdx(){ IDX=L.map((l,i)=>({i,head:nrm(l.t+" "+l.e+" "+l.g.h+" "+l.kw+" "+l.lv),body:nrm(l.g.p+" "+l.g.tip+" "+l.g.r.map(x=>x.join(" ")).join(" ")+" "+l.g.e.a+" "+l.g.e.ex.map(x=>x.join(" ")).join(" "))})); }
+function search(){
+  if(!IDX) buildIdx();
+  view.innerHTML='<div class="sec"><h2>Qidiruv</h2><p>Grammatika mavzusi, dars yoki soʻzni yozing. Masalan: present perfect, shart, majhul, apple.</p></div><label for="q" class="small muted" style="display:block">Qidiruv</label><input class="search" id="q" type="search" placeholder="Masalan: present perfect" autocomplete="off" value="'+esc(lastQ)+'"><div id="res" aria-live="polite"></div>';
+  const q=$("#q"), res=$("#res");
+  const snippet=l=>{const t=l.g.e.a; return t.length>150?t.slice(0,147).replace(/\s+\S*$/,"").replace(/[\s.,;:—-]+$/,"")+"…":t};
+  const card=i=>{const l=L[i];return '<li><a class="rcard" href="#dars-'+(i+1)+'-grammatika"><span class="lv">'+l.lv+' · '+esc(l.t)+'</span><h3>'+esc(l.g.h)+'</h3><p class="small muted">'+esc(snippet(l))+'</p></a></li>'};
+  const draw=()=>{
+    lastQ=q.value; const terms=nrm(q.value).trim().split(/\s+/).filter(Boolean);
+    if(!terms.length){
+      res.innerHTML='<h3 class="rh">Barcha grammatika mavzulari</h3>'+LEVELS.map(v=>'<section class="rsec"><div class="lv">'+v[0]+' · '+v[1]+'</div><ul class="rlist">'+ofLevel(v[0]).map(card).join("")+'</ul></section>').join("");
+      return;
+    }
+    const lessons=IDX.map(x=>{const t=x.head+" "+x.body; if(!terms.every(w=>t.includes(w))) return null; return {i:x.i,sc:terms.reduce((a,w)=>a+(x.head.includes(w)?10:0)+(x.body.includes(w)?3:0),0)}}).filter(Boolean).sort((a,b)=>b.sc-a.sc);
+    const words=ALL.filter(x=>{const t=nrm(x.w[0]+" "+x.w[1]); return terms.every(w=>t.includes(w))}).slice(0,24);
+    res.innerHTML='<p class="muted" role="status">'+lessons.length+' ta mavzu va '+words.length+' ta soʻz topildi.</p>'
+      +(lessons.length?'<h3 class="rh">Grammatika va darslar</h3><ul class="rlist">'+lessons.map(x=>card(x.i)).join("")+'</ul>':"")
+      +(words.length?'<h3 class="rh">Soʻzlar</h3><div class="words">'+words.map(x=>wordCard(x.w)).join("")+'</div>':"")
+      +(!lessons.length&&!words.length?'<p class="muted">Hech narsa topilmadi. Boshqa soʻz bilan urinib koʻring, masalan: zamon, shart, majhul yoki inglizcha soʻz.</p>':"");
+  };
+  q.oninput=draw; draw();
+  if(location.hash==="#qidiruv"&&!lastQ) q.focus({preventScroll:true});
+}
+function home(){
+  const ids=ofLevel(P.level), n=ids.filter(passed).length, next=ids.find(i=>!passed(i)), up=LEVELS[LEVELS.findIndex(v=>v[0]===P.level)+1];
+  const cta = next===undefined ? (up?'<a class="btn main" href="#daraja">Keyingi darajaga oʻtish</a>':'<a class="btn main" href="#takrorlash">Soʻzlarni takrorlash</a>') : '<a class="btn main" href="#dars-'+(next+1)+'">'+(n?"Davom ettirish":"Birinchi darsni boshlash")+'</a>';
+  view.innerHTML = '<form class="hsearch" id="hs" role="search"><label for="hq" class="sr">Grammatika yoki soʻz qidirish</label><input class="search" id="hq" type="search" placeholder="Grammatika yoki soʻz qidiring: present perfect, shart…" autocomplete="off"><button type="submit" class="btn main">Qidirish</button></form><section class="hero"><div class="aura" aria-hidden="true"><i></i><i></i></div><div style="min-width:0"><div class="lv">'+P.level+' · '+levelName(P.level)+'</div><h1>Salom, <mark>'+esc(P.name)+'</mark>!</h1><p>'+(next===undefined?"Bu darajadagi barcha darslarni tugatdingiz.":"Keyingi mavzu: «"+esc(L[next].t)+"»")+'</p><div class="row">'+cta+'<a class="btn pop" href="#mock">Mock IELTS</a><a class="btn" href="#daraja">Darajani almashtirish</a></div>'+figs([[ALL.filter(x=>P.best[x.i]).length,"oʻrganilgan soʻz"],[L.filter((_,i)=>passed(i)).length,"tugatilgan dars"],[Object.keys(P.mock).length,"bajarilgan mock boʻlim"]])+'</div>'
+  +'<div><div class="deck"><button type="button" class="flip" id="flip" aria-live="polite"></button></div><div class="deckbar">'+(canSpeak?'<button type="button" class="btn" id="hSay">Eshitish</button>':"")+'<button type="button" class="btn pop" id="hNext">Keyingi soʻz</button></div></div></section>'
+  +'<section><div class="sec"><h2>'+P.level+' darajasi mavzulari</h2><p>'+ids.length+' ta darsdan '+n+' tasi tugatildi. Darsni tugatish uchun testda kamida 70% toʻplang.</p><div class="bar" role="progressbar" aria-label="Daraja natijasi" aria-valuemin="0" aria-valuemax="'+ids.length+'" aria-valuenow="'+n+'"><i data-grow data-w="'+(n/ids.length*100)+'"></i></div></div>'
+  +'<ol class="path">'+ids.map((i,k)=>{const l=L[i];return '<li class="'+(passed(i)?"done":"")+'"><a href="#dars-'+(i+1)+'"><span class="num">'+(passed(i)?"✓":k+1)+'</span><span style="min-width:0"><span class="lv">'+esc(l.e)+'</span><h3>'+esc(l.t)+'</h3><span class="meta">'+l.w.length+' soʻz · '+esc(l.g.h)+(P.best[i]?" · eng yaxshi natija "+P.best[i]+"%":"")+'</span></span></a></li>'}).join("")+'</ol>'
+  +'<div class="cta-band" style="margin-top:28px"><h2>Videolar</h2><p>Har bir darsda mavzuga mos YouTube videolar bor. Daraja boʻyicha tavsiya etilgan kanallarni ham koʻring.</p><div class="row"><a class="btn" href="#video">Videolarni ochish</a></div></div><div class="cta-band" style="margin-top:20px"><h2>Doʻkon</h2><p>Hisobingizda '+xp()+' ball bor. Ularni sayt mavzusi, avatar rangi yoki ketma-ket kunlar himoyasiga sarflang.</p><div class="row"><a class="btn" href="#dokon">Doʻkonni ochish</a></div></div><div class="cta-band" style="margin-top:20px"><h2>IELTS ga tayyorlanyapsizmi?</h2><p>Listening, Reading, Writing va Speaking boʻyicha mini mocklarni vaqt hisobi bilan yeching.</p><div class="row"><a class="btn pop" href="#mock">Mock IELTS</a><a class="btn" href="#daraja-testi">Daraja aniqlash testi</a></div></div><p class="muted small" style="margin-top:22px">'+syncNote+'</p></section>';
+  $("#hs").onsubmit=e=>{e.preventDefault(); lastQ=$("#hq").value.trim(); go("qidiruv")};
+  const pool=shuffle(ALL.filter(x=>L[x.i].lv===P.level)); let k=0, back=false;
+  const f=$("#flip"), draw=()=>{const w=pool[k].w; f.innerHTML='<span class="w">'+esc(back?w[1]:w[0])+'</span><small>'+(back?esc(w[2]):"Tarjimasini koʻrish uchun bosing")+'</small>'; };
+  const anim=()=>{f.classList.remove("turn");void f.offsetWidth;f.classList.add("turn")};
+  f.onclick=()=>{back=!back;draw();anim()};
+  $("#hNext").onclick=()=>{k=(k+1)%pool.length;back=false;draw();anim()};
+  if(canSpeak) $("#hSay").onclick=()=>say(pool[k].w[0]);
+  draw();
+}
+function lesson(i,tab){
+  const l=L[i];
+  view.innerHTML='<a class="back" href="#darslar">← Darslar roʻyxati</a><div class="lv">'+(ofLevel(l.lv).indexOf(i)+1)+'-dars · '+l.lv+' · '+esc(l.e)+'</div><h2>'+esc(l.t)+'</h2><div class="tabs four" role="tablist">'+["Soʻzlar","Grammatika","Mashq","Video"].map((t,j)=>'<button type="button" role="tab" data-tab="'+j+'" aria-selected="'+(j===tab)+'">'+t+'</button>').join("")+'</div><div id="body"></div>';
+  view.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>lesson(i,+b.dataset.tab));
+  const body=$("#body");
+  if(tab===0){
+    body.innerHTML='<div class="row" style="margin-bottom:18px"><button type="button" class="btn" id="hideBtn" aria-pressed="false">Tarjimani yashirish</button></div><div class="words" id="words">'+l.w.map(wordCard).join("")+'</div><button type="button" class="btn main" id="go">Grammatikaga oʻtish</button>';
+    $("#hideBtn").onclick=e=>{const on=$("#words").classList.toggle("hide");e.currentTarget.setAttribute("aria-pressed",on);e.currentTarget.textContent=on?"Tarjimani koʻrsatish":"Tarjimani yashirish"};
+    $("#go").onclick=()=>{lesson(i,1);scrollTo(0,0)};
+  } else if(tab===1){
+    const e=l.g.e;
+    body.innerHTML='<div class="panel simple"><div class="lv">Oddiy qilib tushuntiramiz</div><h3>'+esc(l.g.h)+'</h3><p class="lead">'+esc(e.a)+'</p><div class="exs">'+e.ex.map(x=>'<div class="exrow"><div style="min-width:0"><b lang="en">'+esc(x[0])+'</b><span class="uz">'+esc(x[1])+'</span></div>'+(sayBtn(x[0])||"")+'</div>').join("")+'</div><div class="mist"><div class="lv">Koʻp uchraydigan xato</div><p class="bad"><span class="sr">Xato: </span>✗ <span lang="en">'+esc(e.m[0])+'</span></p><p class="good"><span class="sr">Toʻgʻri: </span>✓ <span lang="en">'+esc(e.m[1])+'</span></p><p class="small muted">'+esc(e.m[2])+'</p></div></div>'
+    +'<div class="panel" style="margin-top:20px"><h3>Qoida va jadval</h3><p>'+esc(l.g.p)+'</p><div class="tbl"><table>'+l.g.r.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+'</td></tr>').join("")+'</table></div><p class="tip">'+esc(l.g.tip)+'</p><div class="row"><button type="button" class="btn main" id="go">Mashqni boshlash</button><button type="button" class="btn" id="gov">Video darslar</button></div></div>';
+    $("#go").onclick=()=>{lesson(i,2);scrollTo(0,0)};
+    $("#gov").onclick=()=>{lesson(i,3);scrollTo(0,0)};
+  } else if(tab===3){
+    const ch=LVCH[l.lv]||LVCH.B1, c1=CH[ch[0]][0], c2=CH[ch[1]][0];
+    body.innerHTML='<div class="panel"><h3>«'+esc(l.g.h)+'» boʻyicha videolar</h3><p class="muted">Havolalar YouTube qidiruv natijalarini ochadi. Eng tushunarli videoni oʻzingiz tanlang. Hammasi yangi oynada ochiladi.</p>'
+    +'<div class="vlist"><a class="vlink" href="'+ytUrl(l.yt+" English grammar lesson")+'" target="_blank" rel="noopener noreferrer"><span class="vt">Shu mavzu boʻyicha video darslar</span><span class="small muted">YouTube: «'+esc(l.yt)+'»</span></a>'
+    +'<a class="vlink" href="'+ytUrl(l.yt+" "+c1)+'" target="_blank" rel="noopener noreferrer"><span class="vt">'+esc(c1)+' kanalidan</span><span class="small muted">Shu mavzu va kanal nomi bilan qidiruv</span></a>'
+    +'<a class="vlink" href="'+ytUrl(l.yt+" "+c2)+'" target="_blank" rel="noopener noreferrer"><span class="vt">'+esc(c2)+' kanalidan</span><span class="small muted">Shu mavzu va kanal nomi bilan qidiruv</span></a></div>'
+    +'<h3>'+l.lv+' darajasi uchun foydali kanallar</h3><div class="vlist">'+ch.map(chLink).join("")+'</div><div class="row"><a class="btn" href="#video">Barcha videolar</a></div></div>';
+  } else quiz(i,body);
+}
+function wordCard(w){ return '<article class="word"><span class="en" lang="en">'+esc(w[0])+'</span>'+(sayBtn(w[0])||"<span></span>")+'<span class="uz">'+esc(w[1])+'</span><p class="ex"><b lang="en">'+esc(w[2])+'</b><span>'+esc(w[3])+'</span></p></article>'; }
+
+function buildQuiz(i){
+  const l=L[i], ws=shuffle(l.w).slice(0,5);
+  const kinds=["en","uz",canSpeak?"ear":"en","en","uz"];
+  const qs=ws.map((w,n)=>{
+    const k=kinds[n], col=k==="uz"?0:1;
+    const opts=shuffle([w[col],...shuffle(l.w.filter(x=>x!==w)).slice(0,3).map(x=>x[col])]);
+    return {type:"pick",ear:k==="ear"?w[0]:null,q:k==="en"?"«"+w[0]+"» nima degani?":k==="uz"?"«"+w[1]+"» inglizcha qanday?":"Eshiting va tarjimasini tanlang",opts,ans:opts.indexOf(w[col]),why:w[0]+" — "+w[1]};
+  });
+  l.q.forEach(g=>qs.push({type:"pick",q:g[0],opts:g[1],ans:g[2],why:g[3]}));
+  l.s.forEach(s=>qs.push({type:"order",q:"Gapni inglizcha tuzing: "+s[0],ans:s[1]}));
+  return qs;
+}
+function quiz(i,body){
+  const qs=buildQuiz(i); let n=0, good=0;
+  function step(){
+    if(n===qs.length) return finish();
+    const q=qs[n];
+    body.innerHTML='<div class="panel"><div class="bar"><i data-w="'+(n/qs.length*100)+'"></i></div><div class="small muted">'+(n+1)+' / '+qs.length+'</div><div class="q" id="qt" tabindex="-1">'+esc(q.q)+'</div>'+(q.ear?'<div class="row"><button type="button" class="btn pop" data-say="'+esc(q.ear)+'">Eshitish</button><button type="button" class="link" id="reveal">Ovoz chiqmasa, soʻzni koʻrsatish</button></div>':"")+'<div id="area"></div><div id="after" role="status"></div></div>';
+    if(q.ear) $("#reveal").onclick=e=>{e.currentTarget.textContent=q.ear};
+    q.type==="pick"?pick(q):order(q);
+  }
+  function after(ok,why){
+    if(ok) good++;
+    $("#after").innerHTML='<div class="fb '+(ok?"ok":"no")+'">'+(ok?"Toʻgʻri! ":"Notoʻgʻri. ")+esc(why)+'</div><div style="margin-top:16px"><button type="button" class="btn main" id="nx">'+(n===qs.length-1?"Natijani koʻrish":"Keyingisi")+'</button></div>';
+    $("#nx").onclick=()=>{n++;step();const t=$("#qt");if(t)t.focus()};
+    $("#nx").focus({preventScroll:true}); $("#nx").scrollIntoView({block:"nearest"});
+  }
+  function pick(q){
+    $("#area").innerHTML='<div class="opts">'+q.opts.map((o,j)=>'<button type="button" class="opt" data-o="'+j+'">'+esc(o)+'</button>').join("")+'</div>';
+    const bs=[...document.querySelectorAll(".opt")];
+    bs.forEach((b,j)=>b.onclick=()=>{bs.forEach(x=>x.disabled=true);bs[q.ans].classList.add("ok");if(j!==q.ans)b.classList.add("no");after(j===q.ans,q.why)});
+  }
+  function order(q){
+    const words=q.ans.split(" "); let mix=shuffle(words); if(mix.join(" ")===q.ans) mix=mix.reverse();
+    const chosen=[];
+    $("#area").innerHTML='<div class="slot" id="slot" aria-label="Sizning gapingiz"></div><div class="chips" id="bank" style="margin:16px 0"></div><button type="button" class="btn main" id="check" disabled>Tekshirish</button>';
+    let locked=false;
+    function draw(){
+      $("#slot").innerHTML=chosen.map((c,p)=>'<button type="button" class="chip" data-p="'+p+'">'+esc(mix[c])+'</button>').join("");
+      $("#bank").innerHTML=mix.map((w,j)=>'<button type="button" class="chip'+(chosen.includes(j)?" used":"")+'" data-j="'+j+'">'+esc(w)+'</button>').join("");
+      $("#check").disabled=locked||chosen.length!==mix.length;
+      document.querySelectorAll("[data-j]").forEach(b=>b.onclick=()=>{if(!locked){chosen.push(+b.dataset.j);draw()}});
+      document.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{if(!locked){chosen.splice(+b.dataset.p,1);draw()}});
+    }
+    $("#check").onclick=()=>{locked=true;$("#check").disabled=true;after(chosen.map(c=>mix[c]).join(" ")===q.ans,"Toʻgʻri javob: "+q.ans)};
+    draw();
+  }
+  function finish(){
+    const pct=Math.round(good/qs.length*100), ok=pct>=70, sib=ofLevel(L[i].lv), nxt=sib[sib.indexOf(i)+1];
+    P.best[i]=Math.max(P.best[i]||0,pct); practiced();
+    body.innerHTML='<div class="panel"><div class="score"><span data-count="'+pct+'">'+pct+'</span>%</div><h3>'+(ok?"Ajoyib, dars tugatildi!":"Yana bir marta urinib koʻring")+'</h3><p>'+qs.length+' ta savoldan '+good+' tasiga toʻgʻri javob berdingiz.</p><div class="row"><button type="button" class="btn" id="again">Qayta ishlash</button>'+(ok&&nxt!==undefined?'<a class="btn main" href="#dars-'+(nxt+1)+'">Keyingi dars</a>':'<a class="btn main" href="#darslar">Darslarga qaytish</a>')+'</div></div>';
+    $("#again").onclick=()=>quiz(i,body);
+  }
+  step();
+}
+function review(){
+  const learned=ALL.filter(x=>P.best[x.i]&&L[x.i].lv===P.level), first=ofLevel(P.level)[0]; const src=learned.length?learned:ALL.filter(x=>x.i===first);
+  let queue=shuffle(src).slice(0,10); const total=queue.length; let known=0, open=false; const missed=new Set();
+  view.innerHTML='<div class="sec"><h2>Takrorlash</h2><p>'+(learned.length?P.level+" darajasida mashq qilgan darslaringizdagi soʻzlar.":"Hozircha "+P.level+" darajasining 1-dars soʻzlari. Dars mashqini bajarsangiz, uning soʻzlari qoʻshiladi.")+'</p></div><div id="body"></div>';
+  const body=$("#body");
+  function step(){
+    if(!queue.length){
+      const gain=total-missed.size; P.bonus+=gain; practiced();
+      body.innerHTML='<div class="panel"><div class="score">+<span data-count="'+gain+'">'+gain+'</span></div><h3>Takrorlash tugadi</h3><p>'+total+' ta soʻzdan '+gain+' tasini birinchi urinishda bildingiz.</p><div class="row"><button type="button" class="btn main" id="again">Yana takrorlash</button></div></div>';
+      $("#again").onclick=review; return;
+    }
+    const w=queue[0].w;
+    body.innerHTML='<div class="panel"><div class="bar"><i data-w="'+(known/total*100)+'"></i></div><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><div class="q">'+esc(w[1])+'</div></div><p class="muted">Inglizcha soʻzni ayting, keyin tekshiring.</p>'
+    +(open?'<div class="words" style="grid-template-columns:minmax(0,1fr);margin:0">'+wordCard(w)+'</div><div class="row"><button type="button" class="btn" id="no">Bilmadim</button><button type="button" class="btn main" id="yes">Bildim</button></div>':'<div><button type="button" class="btn pop" id="show">Javobni koʻrish</button></div>')+'</div>';
+    if(open){ $("#yes").onclick=()=>{queue.shift();known++;open=false;step()}; $("#no").onclick=()=>{missed.add(w[0]);queue.push(queue.shift());open=false;step()}; }
+    else $("#show").onclick=()=>{open=true;step()};
+  }
+  step();
+}
+function dict(){
+  let only=P.level;
+  view.innerHTML='<div class="sec"><h2>Lugʻat</h2><p id="count"></p></div><div class="filters" role="group" aria-label="Daraja">'+[...LEVELS.map(v=>v[0]),""].map(v=>'<button type="button" class="chip" data-f="'+v+'" aria-pressed="'+(v===only)+'">'+(v||"Hammasi")+'</button>').join("")+'</div><label for="find" class="small muted" style="display:block">Inglizcha yoki oʻzbekcha qidiring</label><input class="search" id="find" type="search" placeholder="Masalan: apple yoki non" autocomplete="off"><div class="words" id="list"></div>';
+  const norm=s=>s.toLowerCase().replace(/[ʻʼ’‘'`]/g,"");
+  const draw=()=>{const q=norm($("#find").value.trim());const base=ALL.filter(x=>!only||L[x.i].lv===only);const r=base.filter(x=>!q||norm(x.w[0]+" "+x.w[1]).includes(q));$("#count").textContent=(only||"Barcha darajalar")+": "+base.length+" ta soʻz va ibora.";$("#list").innerHTML=r.length?r.map(x=>wordCard(x.w)).join(""):'<p class="muted">Bu darajada bunday soʻz topilmadi. «Hammasi» tugmasini bosib koʻring.</p>'};
+  view.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>{only=b.dataset.f;view.querySelectorAll("[data-f]").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()});
+  $("#find").oninput=draw; draw();
+}
+function route(){
+  const h=location.hash.slice(1), m=h.match(/^dars-(\d+)(?:-(soz|grammatika|mashq|video))?$/), k=h.match(/^mock(?:-(\d+)(?:-(listening|reading|writing|speaking))?)?$/);
+  let nav="darslar";
+  if(canSpeak) speechSynthesis.cancel();
+  stopTimer();
+  document.body.classList.toggle("onboard",booting||!P.name||!P.level);
+  stats();
+  if(booting) view.innerHTML='<p class="muted" role="status">Hisobingiz tekshirilmoqda…</p>';
+  else if(!P.name) auth();
+  else if(h==="daraja-testi") placement();
+  else if(!P.level||h==="daraja") levels();
+  else if(h==="profil"){nav=h;profile()}
+  else if(m&&L[m[1]-1]) lesson(m[1]-1,{soz:0,grammatika:1,mashq:2,video:3}[m[2]]||0);
+  else if(k&&(!k[1]||MOCKS[k[1]-1])){nav="mock"; if(!k[1]) mockList(); else if(!k[2]) mockHome(k[1]-1); else if(k[2]==="writing") mockWrite(k[1]-1); else if(k[2]==="speaking") mockSpeak(k[1]-1); else mockTest(k[1]-1,k[2])}
+  else if(h==="dokon"){nav=h;shop()}
+  else if(h==="qidiruv"){nav=h;search()}
+  else if(h==="video"){nav=h;videos()}
+  else if(h==="takrorlash"){nav=h;review()}
+  else if(h==="lugat"){nav=h;dict()}
+  else home();
+  document.querySelectorAll("[data-nav]").forEach(a=>a.dataset.nav===nav?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-say]");if(b)say(b.dataset.say)});
+addEventListener("hashchange",()=>{route();scrollTo(0,0)});
+route();
+</script>
+
+</body></html>
